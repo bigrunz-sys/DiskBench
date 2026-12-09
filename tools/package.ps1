@@ -34,15 +34,15 @@ $w = Join-Path $root "packaging\winget\$version"
 New-Item -ItemType Directory -Force $w | Out-Null
 $id = 'bigrunz-sys.DiskBench'
 [IO.File]::WriteAllText("$w\$id.yaml", @"
-# yaml-language-server: `$schema=https://aka.ms/winget-manifest.version.1.6.0.schema.json
+# yaml-language-server: `$schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
 PackageIdentifier: $id
 PackageVersion: $version
 DefaultLocale: en-US
 ManifestType: version
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
 "@, $enc)
 [IO.File]::WriteAllText("$w\$id.installer.yaml", @"
-# yaml-language-server: `$schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+# yaml-language-server: `$schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 PackageIdentifier: $id
 PackageVersion: $version
 InstallerType: exe
@@ -67,10 +67,10 @@ Installers:
   InstallerUrl: $base/DiskBench-Setup.exe
   InstallerSha256: $setupHash
 ManifestType: installer
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
 "@, $enc)
 [IO.File]::WriteAllText("$w\$id.locale.en-US.yaml", @"
-# yaml-language-server: `$schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+# yaml-language-server: `$schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 PackageIdentifier: $id
 PackageVersion: $version
 PackageLocale: en-US
@@ -96,7 +96,7 @@ Tags:
 - ssd
 ReleaseNotesUrl: https://github.com/$repo/releases/tag/v$version
 ManifestType: defaultLocale
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
 "@, $enc)
 
 # ---- Scoop
