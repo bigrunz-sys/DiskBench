@@ -1,0 +1,17 @@
+{
+    "version": "2.3",
+    "description": "Disk health, speed test and safe maintenance for SSDs and hard drives.",
+    "homepage": "https://github.com/bigrunz-sys/DiskBench",
+    "license": "MIT",
+    "url": "https://github.com/bigrunz-sys/DiskBench/releases/download/v2.3/DiskBench-Portable.zip",
+    "hash": "5d65e8efc104ea54f42fbb7cfec938f49216b965f6b0bee2ac37250bb6ed99b0",
+    "extract_dir": "DiskBench Portable",
+    "bin": "DiskBench.exe",
+    "shortcuts": [["DiskBench.exe", "DiskBench"]],
+    "persist": "Reports",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/bigrunz-sys/DiskBench/releases/download/v$version/DiskBench-Portable.zip",
+        "extract_dir": "DiskBench Portable"
+    }
+}

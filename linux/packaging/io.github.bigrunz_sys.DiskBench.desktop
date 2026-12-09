@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=DiskBench
+GenericName=Disk health and benchmark
+Comment=Check disk health, test speed and run safe maintenance
+Comment[it]=Controlla salute e velocità dei dischi, con manutenzione sicura
+Comment[ru]=Проверка состояния и скорости дисков, безопасное обслуживание
+Comment[es]=Comprueba la salud y la velocidad de los discos, con mantenimiento seguro
+Exec=diskbench
+Icon=diskbench
+Terminal=false
+Categories=System;Utility;GTK;
+Keywords=disk;ssd;hdd;nvme;smart;benchmark;health;speed;
+StartupWMClass=io.github.bigrunz_sys.DiskBench

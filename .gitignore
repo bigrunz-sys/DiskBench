@@ -1,0 +1,25 @@
+# build output and packages: they go into Releases, not into the source
+bin/
+dist/
+*.exe
+*.old
+
+# reports and logs written on real machines (they contain PC names and disk serials)
+Reports/
+Rapporti/
+DiskBench Reports/
+DiskBench-log/
+testlog*/
+errors.txt
+errori.txt
+*.csv
+
+# system files
+Thumbs.db
+desktop.ini
+
+# launch notes and post drafts, kept local
+launch/
+
+# Python
+__pycache__/

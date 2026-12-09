@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>DiskBench</vendor>
+  <vendor_url>https://github.com/bigrunz-sys/DiskBench</vendor_url>
+  <action id="io.github.bigrunz_sys.diskbench.helper">
+    <description>Read disk health and run safe disk checks</description>
+    <message>DiskBench needs root access to read the disk health (SMART) and run read-only checks. It never changes your files.</message>
+    <message xml:lang="it">DiskBench ha bisogno dell'accesso root per leggere la salute dei dischi (SMART) ed eseguire controlli in sola lettura. Non modifica mai i tuoi file.</message>
+    <message xml:lang="ru">DiskBench нужны права root, чтобы читать состояние дисков (SMART) и выполнять проверки только на чтение. Ваши файлы никогда не изменяются.</message>
+    <message xml:lang="es">DiskBench necesita acceso root para leer la salud de los discos (SMART) y hacer comprobaciones de solo lectura. Nunca modifica tus archivos.</message>
+    <icon_name>diskbench</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/diskbench/diskbench-helper</annotate>
+  </action>
+</policyconfig>

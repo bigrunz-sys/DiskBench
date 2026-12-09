@@ -1,0 +1,6 @@
+*.sh text eol=lf
+linux/**/*.py text eol=lf
+linux/packaging/* text eol=lf
+linux/packaging/*.desktop text eol=lf
+*.png binary
+*.ico binary

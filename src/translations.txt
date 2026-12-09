@@ -1,0 +1,558 @@
+# DiskBench translations. One line per text: English ¦ Italian ¦ Russian ¦ Spanish
+# Keep {0}, {1:N0} and similar placeholders exactly as they are. \n is a line break.
+(a full check is needed, it may take long).¦(serve un controllo completo, può richiedere molto tempo).¦(нужна полная проверка, она может занять много времени).¦(se necesita una comprobación completa, puede tardar bastante).
+0309 or later¦0309 o successiva¦0309 или новее¦0309 o posterior
+1 MB/s = 1,000,000 bytes/s  ·  the value shown is the best run  ·  Windows cache disabled  ·  random, incompressible data¦1 MB/s = 1.000.000 byte/s  ·  il valore mostrato è il passaggio migliore  ·  cache di Windows disattivata  ·  dati casuali non comprimibili¦1 MB/s = 1 000 000 байт/с  ·  показан лучший прогон  ·  кэш Windows отключён  ·  случайные несжимаемые данные¦1 MB/s = 1.000.000 bytes/s  ·  el valor mostrado es la mejor pasada  ·  caché de Windows desactivada  ·  datos aleatorios no comprimibles
+10 Gbit/s USB 3.2 enclosure¦box USB 3.2 da 10 Gbit/s¦корпус USB 3.2 на 10 Гбит/с¦caja USB 3.2 de 10 Gbit/s
+1B2QJXD7 or later¦1B2QJXD7 o successiva¦1B2QJXD7 или новее¦1B2QJXD7 o posterior
+4K random, deep queue¦Casuale 4K, coda profonda¦Случайный 4K, глубокая очередь¦Aleatorio 4K, cola profunda
+4K random, single queue¦Casuale 4K, coda singola¦Случайный 4K, одиночная очередь¦Aleatorio 4K, cola única
+5 Gbit/s USB 3.0¦USB 3.0 da 5 Gbit/s¦USB 3.0 на 5 Гбит/с¦USB 3.0 de 5 Gbit/s
+5B2QGXA7 or later¦5B2QGXA7 o successiva¦5B2QGXA7 или новее¦5B2QGXA7 o posterior
+A Windows setting will be turned back on (fsutil behavior set DisableDeleteNotify 0).\n\nIt does not read, move or change any file.¦Verrà riattivata un'impostazione di Windows (fsutil behavior set DisableDeleteNotify 0).\n\nNon legge, non sposta e non modifica nessun file.¦Будет снова включён параметр Windows (fsutil behavior set DisableDeleteNotify 0).\n\nФайлы не читаются, не перемещаются и не изменяются.¦Se volverá a activar un ajuste de Windows (fsutil behavior set DisableDeleteNotify 0).\n\nNo lee, no mueve ni modifica ningún archivo.
+A speed test is running. Stop it and close DiskBench?¦È in corso un test di velocità. Vuoi interromperlo e chiudere DiskBench?¦Идёт тест скорости. Остановить его и закрыть DiskBench?¦Hay una prueba de velocidad en curso. ¿Quieres detenerla y cerrar DiskBench?
+A temporary file is created and deleted at the end. The data already on the disk is not touched.¦Viene creato un file temporaneo che sarà eliminato alla fine. I dati già presenti sul disco non vengono toccati.¦Создаётся временный файл, который в конце удаляется. Данные на диске не затрагиваются.¦Se crea un archivo temporal que se elimina al terminar. Los datos que ya hay en el disco no se tocan.
+ATA pass-through: no SMART response¦ATA pass-through: nessuna risposta SMART¦ATA pass-through: нет ответа SMART¦ATA pass-through: sin respuesta SMART
+All operations are safe for your data: no file was deleted, moved or changed, and no data was sent over the internet.¦Tutte le operazioni sono sicure per i dati: nessun file è stato cancellato, spostato o modificato e nessun dato è stato inviato su Internet.¦Все операции безопасны для ваших данных: ни один файл не был удалён, перемещён или изменён, и никакие данные не отправлялись в интернет.¦Todas las operaciones son seguras para tus datos: no se ha borrado, movido ni modificado ningún archivo y no se ha enviado ningún dato por Internet.
+All partitions:¦Tutte le partizioni:¦Все разделы:¦Todas las particiones:
+An almost full SSD writes more slowly and wears out faster: keep at least 10-15% free.¦Un SSD quasi pieno scrive più lentamente e si usura di più: tieni libero almeno il 10-15%.¦Почти заполненный SSD записывает медленнее и быстрее изнашивается: оставляйте свободными хотя бы 10–15%.¦Un SSD casi lleno escribe más despacio y se desgasta antes: deja libre al menos un 10-15 %.
+Attribute¦Attributo¦Атрибут¦Atributo
+Attribute {0:X2} {1}: value {2} <= threshold {3}¦Attributo {0:X2} {1}: valore {2} <= soglia {3}¦Атрибут {0:X2} {1}: значение {2} <= порог {3}¦Atributo {0:X2} {1}: valor {2} <= umbral {3}
+Available spare¦Spare disponibile¦Доступный резерв¦Reserva disponible
+Back up your data and check the disk again in a few weeks: if the values get worse, replace it.¦Fai una copia dei dati e ricontrolla il disco tra qualche settimana: se i valori peggiorano, sostituiscilo.¦Сделайте резервную копию данных и проверьте диск снова через несколько недель: если значения ухудшатся, замените его.¦Haz una copia de seguridad y vuelve a revisar el disco dentro de unas semanas: si los valores empeoran, cámbialo.
+Below threshold¦Sotto la soglia¦Ниже порога¦Por debajo del umbral
+Benchmark¦Benchmark¦Тест скорости¦Benchmark
+Boot/system disk¦Disco di avvio/sistema¦Загрузочный/системный диск¦Disco de arranque/sistema
+Bus / interface¦Bus / interfaccia¦Шина / интерфейс¦Bus / interfaz
+CAUTION¦ATTENZIONE¦ВНИМАНИЕ¦PRECAUCIÓN
+CHECKS AND MAINTENANCE¦CONTROLLI E MANUTENZIONE¦ПРОВЕРКИ И ОБСЛУЖИВАНИЕ¦COMPROBACIONES Y MANTENIMIENTO
+CRITICAL¦CRITICO¦КРИТИЧНО¦CRÍTICO
+Cannot start the test: not enough free space on drive {0}:¦Impossibile avviare il test: spazio insufficiente sull'unità {0}:¦Не удаётся начать тест: недостаточно свободного места на диске {0}:¦No se puede iniciar la prueba: no hay espacio suficiente en la unidad {0}:
+Capacity¦Capacità¦Ёмкость¦Capacidad
+Caution¦Attenzione¦Внимание¦Precaución
+Check again¦Ripeti controllo¦Проверить снова¦Volver a comprobar
+Check and repair¦Controllo e riparazione¦Проверка и исправление¦Comprobación y reparación
+Check completed at {0:HH:mm}  ·  problems: {1}  ·  warnings: {2}¦Controllo completato alle {0:HH:mm}  ·  problemi: {1}  ·  avvisi: {2}¦Проверка завершена в {0:HH:mm}  ·  проблем: {1}  ·  предупреждений: {2}¦Comprobación terminada a las {0:HH:mm}  ·  problemas: {1}  ·  avisos: {2}
+Check: problems {0}, warnings {1}¦Controllo: problemi {0}, avvisi {1}¦Проверка: проблем {0}, предупреждений {1}¦Comprobación: problemas {0}, avisos {1}
+Checking TRIM...¦Verifica del TRIM...¦Проверка TRIM...¦Comprobando TRIM...
+Checking the file system of drive {0}: read-only (on large or USB disks this may take a few minutes)...¦Controllo del file system dell'unità {0}: in sola lettura (su dischi grandi o USB può richiedere alcuni minuti)...¦Проверка файловой системы диска {0}: только чтение (на больших или USB-дисках это может занять несколько минут)...¦Comprobando el sistema de archivos de la unidad {0}: solo lectura (en discos grandes o USB puede tardar unos minutos)...
+Close¦Chiudi¦Закрыть¦Cerrar
+Close DiskBench before installing or updating it, then try again.¦Chiudi DiskBench prima di installarlo o aggiornarlo, poi riprova.¦Закройте DiskBench перед установкой или обновлением и попробуйте снова.¦Cierra DiskBench antes de instalarlo o actualizarlo y vuelve a intentarlo.
+Close DiskBench before uninstalling it, then try again.¦Chiudi DiskBench prima di disinstallarlo, poi riprova.¦Закройте DiskBench перед удалением и попробуйте снова.¦Cierra DiskBench antes de desinstalarlo y vuelve a intentarlo.
+Compared with the expected speed ({0}): {1}.¦Confronto con la velocità attesa ({0}): {1}.¦Сравнение с ожидаемой скоростью ({0}): {1}.¦Comparación con la velocidad esperada ({0}): {1}.
+Completed¦Completato¦Завершено¦Completado
+Controller busy time¦Tempo di attività del controller¦Время занятости контроллера¦Tiempo de actividad del controlador
+Could not open the disk (error {0}): administrator rights are required¦Impossibile aprire il disco (errore {0}): servono i privilegi di amministratore¦Не удалось открыть диск (ошибка {0}): нужны права администратора¦No se pudo abrir el disco (error {0}): se necesitan permisos de administrador
+Critical¦Critico¦Критично¦Crítico
+Current¦Attuale¦Текущее¦Actual
+DISK REPORT¦RAPPORTO DISCHI¦ОТЧЁТ О ДИСКАХ¦INFORME DE DISCOS
+DISK {0}  ·  {1}¦DISCO {0}  ·  {1}¦ДИСК {0}  ·  {1}¦DISCO {0}  ·  {1}
+Damaged sectors¦Settori danneggiati¦Повреждённые секторы¦Sectores dañados
+Dark mode¦Modalità scura¦Тёмная тема¦Modo oscuro
+Data¦Dati¦Данные¦Datos
+Data errors¦Errori sui dati¦Ошибки данных¦Errores de datos
+Data integrity errors (Media Errors): {0}¦Errori di integrità dei dati (Media Errors): {0}¦Ошибки целостности данных (Media Errors): {0}¦Errores de integridad de datos (Media Errors): {0}
+Data read¦Dati letti¦Прочитано данных¦Datos leídos
+Data written¦Dati scritti¦Записано данных¦Datos escritos
+Degraded¦Degradato¦Снижена работоспособность¦Degradado
+Details were saved in Reports\errors.txt¦I dettagli sono stati salvati in Reports\errors.txt¦Подробности сохранены в Reports\errors.txt¦Los detalles se han guardado en Reports\errors.txt
+Diagnostics¦Diagnostica¦Диагностика¦Diagnóstico
+Disk¦Disco¦Диск¦Disco
+Disk and file system checks are read-only; fixes that could touch your data are only suggested, never run automatically.¦I controlli del disco e del file system sono in sola lettura; le correzioni che potrebbero toccare i dati vengono solo consigliate, mai eseguite da sole.¦Проверки диска и файловой системы выполняются только в режиме чтения; исправления, которые могут затронуть данные, только предлагаются и никогда не запускаются автоматически.¦Las comprobaciones del disco y del sistema de archivos son de solo lectura; las correcciones que podrían afectar a tus datos solo se recomiendan, nunca se ejecutan solas.
+Disk health and speed¦Salute e velocità dei dischi¦Состояние и скорость дисков¦Salud y velocidad de los discos
+Disk health...¦Salute del disco...¦Состояние диска...¦Salud del disco...
+Disk {0}  ·  {1}  ·  {2}  ·  {3}¦Disco {0}  ·  {1}  ·  {2}  ·  {3}¦Диск {0}  ·  {1}  ·  {2}  ·  {3}¦Disco {0}  ·  {1}  ·  {2}  ·  {3}
+DiskBench does not delete, move or change your files, and it never formats or changes partitions.¦DiskBench non cancella, non sposta e non modifica i tuoi file, e non formatta né cambia mai le partizioni.¦DiskBench не удаляет, не перемещает и не изменяет ваши файлы и никогда не форматирует диски и не меняет разделы.¦DiskBench no borra, no mueve ni modifica tus archivos, y nunca formatea ni cambia las particiones.
+DiskBench does not download or install firmware. Before updating: back up your data, connect the disk internally (not through a USB enclosure), keep the PC powered and do not interrupt the update.¦DiskBench non scarica e non installa firmware. Prima di aggiornare: fai una copia dei dati, collega il disco internamente (non tramite box USB), tieni il PC alimentato e non interrompere l'aggiornamento.¦DiskBench не скачивает и не устанавливает прошивки. Перед обновлением сделайте резервную копию данных, подключите диск внутри компьютера (не через USB-корпус), обеспечьте стабильное питание ПК и не прерывайте обновление.¦DiskBench no descarga ni instala firmware. Antes de actualizar: haz una copia de seguridad, conecta el disco internamente (no a través de una caja USB), mantén el PC enchufado y no interrumpas la actualización.
+DiskBench has been uninstalled.¦DiskBench è stato disinstallato.¦DiskBench удалён.¦DiskBench se ha desinstalado.
+DiskBench is installed.\n\nYou will find it in the Start menu and on the desktop. Start it now?¦DiskBench è installato.\n\nLo trovi nel menu Start e sul desktop. Vuoi avviarlo adesso?¦DiskBench установлен.\n\nОн есть в меню «Пуск» и на рабочем столе. Запустить сейчас?¦DiskBench se ha instalado.\n\nLo encontrarás en el menú Inicio y en el escritorio. ¿Quieres abrirlo ahora?
+DiskBench is running without administrator rights. Use "Restart as administrator" in the sidebar to read SMART data.¦DiskBench è in esecuzione senza privilegi di amministratore. Usa «Riavvia come amministratore» nella barra laterale per leggere i dati SMART.¦DiskBench запущен без прав администратора. Чтобы прочитать данные SMART, нажмите «Перезапустить от имени администратора» на боковой панели.¦DiskBench se está ejecutando sin permisos de administrador. Usa «Reiniciar como administrador» en la barra lateral para leer los datos SMART.
+DiskBench must be run as administrator.¦DiskBench deve essere avviato come amministratore.¦DiskBench нужно запустить от имени администратора.¦DiskBench debe ejecutarse como administrador.
+DiskBench report¦Rapporto DiskBench¦Отчёт DiskBench¦Informe DiskBench
+DiskBench setup¦Installazione di DiskBench¦Установка DiskBench¦Instalación de DiskBench
+Disks¦Dischi¦Диски¦Discos
+Do you want to continue?¦Vuoi continuare?¦Продолжить?¦¿Quieres continuar?
+Done (demo: nothing was changed).¦Fatto (demo: non è stato modificato nulla).¦Готово (демо: ничего не изменено).¦Hecho (demo: no se ha cambiado nada).
+Drive {0}: is almost full ({1:0}% free)¦L'unità {0}: è quasi piena ({1:0}% libero)¦Диск {0}: почти заполнен (свободно {1:0}%)¦La unidad {0}: está casi llena ({1:0} % libre)
+Drive {0}: is not ready (disconnected or no media).¦L'unità {0}: non è pronta (scollegata o senza supporto).¦Диск {0}: не готов (отключён или нет носителя).¦La unidad {0}: no está lista (desconectada o sin soporte).
+Drive {0}: is not valid.¦L'unità {0}: non è valida.¦Диск {0}: недопустим.¦La unidad {0}: no es válida.
+Duration¦Durata¦Длительность¦Duración
+During the test, the deep-queue sequential results are compared live with these values.¦Durante il test i risultati sequenziali a coda profonda vengono confrontati in diretta con questi valori.¦Во время теста результаты последовательных операций с глубокой очередью сравниваются с этими значениями в реальном времени.¦Durante la prueba, los resultados secuenciales con cola profunda se comparan en directo con estos valores.
+EFI System¦Sistema EFI¦Системный раздел EFI¦Sistema EFI
+ERROR:¦ERRORE:¦ОШИБКА:¦ERROR:
+Enable TRIM¦Attiva TRIM¦Включить TRIM¦Activar TRIM
+End of report¦Fine del rapporto¦Конец отчёта¦Fin del informe
+Error¦Errore¦Ошибка¦Error
+Error log entries¦Voci nel registro errori¦Записей в журнале ошибок¦Entradas en el registro de errores
+Errors in the file system of drive {0}:¦Errori nel file system dell'unità {0}:¦Ошибки файловой системы диска {0}:¦Errores en el sistema de archivos de la unidad {0}:
+Expected speed¦Velocità attesa¦Ожидаемая скорость¦Velocidad esperada
+External USB SSD¦SSD esterno USB¦Внешний USB SSD¦SSD externo USB
+External USB disk¦Disco esterno USB¦Внешний USB-диск¦Disco externo USB
+External USB hard disk¦Hard disk esterno USB¦Внешний USB жёсткий диск¦Disco duro externo USB
+Failed:¦Non riuscito:¦Не удалось:¦Error:
+File system check not run¦Controllo del file system non eseguito¦Проверка файловой системы не выполнена¦No se ha comprobado el sistema de archivos
+Firmware¦Firmware¦Прошивка¦Firmware
+Firmware is never downloaded or installed: DiskBench only tells you whether an update is recommended and where to get it.¦Il firmware non viene mai scaricato né installato: DiskBench indica solo se un aggiornamento è consigliato e dove trovarlo.¦Прошивка никогда не скачивается и не устанавливается: DiskBench лишь сообщает, рекомендуется ли обновление и где его взять.¦El firmware nunca se descarga ni se instala: DiskBench solo te dice si se recomienda una actualización y dónde conseguirla.
+Firmware update RECOMMENDED (version {0})¦Aggiornamento firmware CONSIGLIATO (versione {0})¦РЕКОМЕНДУЕТСЯ обновить прошивку (версия {0})¦Actualización de firmware RECOMENDADA (versión {0})
+Firmware {0}: OEM disk¦Firmware {0}: disco OEM¦Прошивка {0}: OEM-диск¦Firmware {0}: disco OEM
+Firmware {0}: no known issues¦Firmware {0}: nessun problema noto¦Прошивка {0}: известных проблем нет¦Firmware {0}: sin problemas conocidos
+Firmware...¦Firmware...¦Прошивка...¦Firmware...
+For an NVMe SSD this is low: the slot may be limited or the disk may be overheating.¦Per un SSD NVMe è bassa: lo slot potrebbe essere limitato o il disco surriscaldato.¦Для NVMe SSD это мало: слот может быть ограничен или диск перегревается.¦Para un SSD NVMe es baja: puede que la ranura esté limitada o que el disco se esté calentando demasiado.
+For an internal SSD this is lower than expected: check the connection, the port and the drivers.¦Per un SSD interno è più bassa del previsto: controlla collegamento, porta e driver.¦Для внутреннего SSD это ниже ожидаемого: проверьте подключение, порт и драйверы.¦Para un SSD interno es más baja de lo esperado: revisa la conexión, el puerto y los controladores.
+GOOD¦BUONO¦ХОРОШО¦BUENO
+Good¦Buono¦Хорошо¦Bueno
+HEALTH STATUS:¦STATO DI SALUTE:¦СОСТОЯНИЕ:¦ESTADO DE SALUD:
+Hard disk (HDD)¦Hard disk (HDD)¦Жёсткий диск (HDD)¦Disco duro (HDD)
+Health status¦Stato di salute¦Состояние¦Estado de salud
+Health:¦Salute:¦Состояние:¦Salud:
+Healthy¦Integro¦Исправен¦Correcto
+High temperature: {0} °C (recommended limit {1} °C)¦Temperatura elevata: {0} °C (limite consigliato {1} °C)¦Высокая температура: {0} °C (рекомендуемый предел {1} °C)¦Temperatura alta: {0} °C (límite recomendado {1} °C)
+Hot NVMe SSDs slow down to protect themselves: check the airflow or add a heatsink.¦Gli SSD NVMe caldi rallentano per proteggersi: controlla l'aerazione o aggiungi un dissipatore.¦Горячие NVMe SSD замедляются, чтобы защитить себя: проверьте обдув или добавьте радиатор.¦Los SSD NVMe calientes se ralentizan para protegerse: revisa la ventilación o añade un disipador.
+How many times each test is repeated: the best result is kept.¦Quante volte si ripete ogni prova: si tiene il risultato migliore.¦Сколько раз повторяется каждый тест: учитывается лучший результат.¦Cuántas veces se repite cada prueba: se guarda el mejor resultado.
+How to read it: higher numbers mean a faster disk. The sequential rows matter when copying big files; the 4K random rows, especially the single-queue one, matter for how responsive Windows and your programs feel.¦Come leggerlo: numeri più alti significano un disco più veloce. Le righe sequenziali contano quando si copiano file grandi; le righe casuali 4K, soprattutto quella a coda singola, contano per la reattività di Windows e dei programmi.¦Как читать: чем больше числа, тем быстрее диск. Последовательные строки важны при копировании больших файлов; строки случайного доступа 4K, особенно с одиночной очередью, определяют отзывчивость Windows и программ.¦Cómo leerlo: cuanto más altos los números, más rápido es el disco. Las filas secuenciales importan al copiar archivos grandes; las filas aleatorias 4K, sobre todo la de cola única, importan para la agilidad de Windows y de tus programas.
+If the PC slot is PCIe 3.0, the practical maximum is about 3,500 MB/s.¦Se lo slot del PC è PCIe 3.0, il massimo pratico è circa 3.500 MB/s.¦Если слот ПК — PCIe 3.0, практический максимум около 3 500 MB/s.¦Si la ranura del PC es PCIe 3.0, el máximo práctico es de unos 3.500 MB/s.
+Improve the airflow around the disk: heat shortens its life.¦Migliora l'aerazione del disco: il calore ne riduce la durata.¦Улучшите обдув диска: перегрев сокращает срок его службы.¦Mejora la ventilación del disco: el calor acorta su vida útil.
+Information¦Informazioni¦Информация¦Información
+Install DiskBench {0}?\n\n•  it is installed for your user only, no administrator rights needed\n•  shortcuts are added to the Start menu and the desktop\n•  you can uninstall it from Settings → Apps\n\nDiskBench does not collect or send any data.¦Installare DiskBench {0}?\n\n•  viene installato solo per il tuo utente, senza permessi di amministratore\n•  vengono creati i collegamenti nel menu Start e sul desktop\n•  puoi disinstallarlo da Impostazioni → App\n\nDiskBench non raccoglie e non invia dati.¦Установить DiskBench {0}?\n\n•  программа устанавливается только для вашей учётной записи, права администратора не нужны\n•  ярлыки появятся в меню «Пуск» и на рабочем столе\n•  удалить её можно в «Параметры → Приложения»\n\nDiskBench не собирает и не отправляет никаких данных.¦¿Instalar DiskBench {0}?\n\n•  se instala solo para tu usuario, sin permisos de administrador\n•  se crean accesos directos en el menú Inicio y en el escritorio\n•  puedes desinstalarlo desde Configuración → Aplicaciones\n\nDiskBench no recopila ni envía ningún dato.
+Installation failed:¦Installazione non riuscita:¦Не удалось установить:¦Error en la instalación:
+Integrity errors¦Errori di integrità¦Ошибки целостности¦Errores de integridad
+Interface¦Interfaccia¦Интерфейс¦Interfaz
+Internal health (SMART) is good¦La salute interna (SMART) è buona¦Внутреннее состояние (SMART) хорошее¦La salud interna (SMART) es buena
+Invalid SMART checksum: values may be unreliable¦Checksum SMART non valido: i valori potrebbero essere inaffidabili¦Неверная контрольная сумма SMART: значения могут быть недостоверны¦Suma de comprobación SMART no válida: los valores podrían no ser fiables
+It reduces SSD performance. It can only be fixed by recreating the partition, which requires moving the data: DiskBench does not do it.¦Riduce le prestazioni degli SSD. Si corregge solo ricreando la partizione, operazione che richiede di spostare i dati: DiskBench non la esegue.¦Это снижает производительность SSD. Исправить можно только пересозданием раздела, что требует переноса данных: DiskBench этого не делает.¦Reduce el rendimiento del SSD. Solo se corrige volviendo a crear la partición, lo que obliga a mover los datos: DiskBench no lo hace.
+KEY FACTS¦DATI PRINCIPALI¦ОСНОВНЫЕ СВЕДЕНИЯ¦DATOS PRINCIPALES
+Known issue: {0}. The manufacturer fixed it with version {1}. Update with {2}.¦Problema noto: {0}. Il produttore l'ha corretto con la versione {1}. Aggiorna con {2}.¦Известная проблема: {0}. Производитель исправил её в версии {1}. Обновите с помощью: {2}.¦Problema conocido: {0}. El fabricante lo corrigió en la versión {1}. Actualiza con {2}.
+Language¦Lingua¦Язык¦Idioma
+Limited mode¦Modalità limitata¦Ограниченный режим¦Modo limitado
+Lost communication¦Comunicazione persa¦Связь потеряна¦Comunicación perdida
+Low remaining SSD life ({0}%)¦Vita residua dell'SSD bassa ({0}%)¦Низкий остаточный ресурс SSD ({0}%)¦Vida útil restante del SSD baja ({0} %)
+Low remaining life ({0}%)¦Vita residua bassa ({0}%)¦Низкий остаточный ресурс ({0}%)¦Vida útil restante baja ({0} %)
+Maximize¦Ingrandisci¦Развернуть¦Maximizar
+Microsoft Reserved¦Riservata Microsoft¦Зарезервировано Microsoft¦Reservada de Microsoft
+Minimize¦Riduci a icona¦Свернуть¦Minimizar
+Model¦Modello¦Модель¦Modelo
+NOTE: the program did not have administrator rights, so the SMART data (internal disk health) was not read. For a complete analysis, run DiskBench as administrator.¦NOTA: il programma non aveva i permessi di amministratore, quindi i dati SMART (salute interna del disco) non sono stati letti. Per un'analisi completa avvia DiskBench come amministratore.¦ПРИМЕЧАНИЕ: у программы не было прав администратора, поэтому данные SMART (внутреннее состояние диска) не были прочитаны. Для полного анализа запустите DiskBench от имени администратора.¦NOTA: el programa no tenía permisos de administrador, así que no se han leído los datos SMART (salud interna del disco). Para un análisis completo, ejecuta DiskBench como administrador.
+NTFS (system)¦NTFS (sistema)¦NTFS (системный)¦NTFS (sistema)
+NVM reliability degraded¦affidabilità della memoria NVM ridotta¦снижена надёжность памяти NVM¦fiabilidad de la memoria NVM reducida
+NVMe SMART not available (error {0})¦SMART NVMe non disponibile (errore {0})¦SMART NVMe недоступен (ошибка {0})¦SMART NVMe no disponible (error {0})
+NVMe SMART: empty log¦SMART NVMe: registro vuoto¦SMART NVMe: пустой журнал¦SMART NVMe: registro vacío
+NVMe SMART: invalid response¦SMART NVMe: risposta non valida¦SMART NVMe: неверный ответ¦SMART NVMe: respuesta no válida
+NVMe SSD, model not in the built-in list¦SSD NVMe, modello non presente nell'elenco interno¦NVMe SSD, модели нет во встроенном списке¦SSD NVMe, modelo no incluido en la lista interna
+NVMe SSDs range from about 1,500 to over 7,000 MB/s depending on the model and the slot: use "Search specs online" for the exact value.¦Gli SSD NVMe vanno da circa 1.500 a oltre 7.000 MB/s a seconda del modello e dello slot: usa «Cerca specifiche online» per il valore esatto.¦Скорость NVMe SSD — примерно от 1 500 до более чем 7 000 MB/s в зависимости от модели и слота: точное значение найдёте через «Найти характеристики в интернете».¦Los SSD NVMe van de unos 1.500 a más de 7.000 MB/s según el modelo y la ranura: usa «Buscar especificaciones en línea» para ver el valor exacto.
+Name reported by the USB enclosure:¦Nome indicato dal box USB:¦Имя, которое сообщает USB-корпус:¦Nombre que muestra la caja USB:
+No¦No¦Нет¦No
+No data leaves the PC: DiskBench does not use the internet and does not upload anything. Official websites open in your browser only if you click them.¦Nessun dato lascia il PC: DiskBench non usa Internet e non carica niente. I siti ufficiali si aprono nel browser solo se li clicchi tu.¦Данные не покидают компьютер: DiskBench не использует интернет и ничего не загружает. Официальные сайты открываются в браузере, только если вы сами по ним щёлкнете.¦Ningún dato sale del PC: DiskBench no usa Internet y no sube nada. Las webs oficiales se abren en el navegador solo si haces clic en ellas.
+No disks found¦Nessun disco trovato¦Диски не найдены¦No se encontraron discos
+No disks were found. Press "Refresh disks" to try again.¦Non è stato trovato nessun disco. Premi «Aggiorna dischi» per riprovare.¦Диски не найдены. Нажмите «Обновить список дисков», чтобы попробовать снова.¦No se ha encontrado ningún disco. Pulsa «Actualizar discos» para volver a intentarlo.
+No media inserted (empty reader): disk not analyzed¦Nessun supporto inserito (lettore vuoto): disco non analizzato¦Носитель не вставлен (пустой кардридер): диск не проверялся¦No hay soporte insertado (lector vacío): disco no analizado
+No parameter reports problems.¦Nessun parametro segnala problemi.¦Ни один параметр не указывает на проблемы.¦Ningún parámetro indica problemas.
+No partitions¦Nessuna partizione¦Нет разделов¦Sin particiones
+No problems found: all SMART values are within the normal range.¦Nessun problema rilevato: tutti i valori SMART sono nella norma.¦Проблем не обнаружено: все значения SMART в норме.¦No se han encontrado problemas: todos los valores SMART están dentro de lo normal.
+No software can fix a physical failure: copy your important data RIGHT AWAY and replace the disk. Avoid benchmarks and long scans.¦Nessun programma può riparare un guasto fisico: copia SUBITO i dati importanti e sostituisci il disco. Evita benchmark e scansioni lunghe.¦Ни одна программа не исправит физическую неисправность: НЕМЕДЛЕННО скопируйте важные данные и замените диск. Не запускайте тесты скорости и длительные проверки.¦Ningún programa puede reparar una avería física: copia tus datos importantes YA MISMO y cambia el disco. Evita los benchmarks y los análisis largos.
+No unreadable areas, but many slow ones: the disk struggles to read some areas (wear or connection problems). Keep an eye on it and back up your data.¦Nessuna zona illeggibile, ma molte zone lente: il disco fatica a leggere alcune aree (usura o problemi di collegamento). Tienilo d'occhio e fai una copia dei dati.¦Нечитаемых областей нет, но много медленных: диску тяжело читать некоторые участки (износ или проблемы с подключением). Следите за ним и сделайте резервную копию.¦No hay zonas ilegibles, pero sí muchas lentas: al disco le cuesta leer algunas áreas (desgaste o problemas de conexión). Vigílalo y haz una copia de seguridad.
+None¦Nessuno¦Нет¦Ninguno
+Not available¦Non disponibile¦Недоступно¦No disponible
+Not enough free space on drive {0}: the test needs at least {1} free, but only {2} are available.\n\nChoose a smaller test file or free up some space on the disk.¦Spazio insufficiente sull'unità {0}: per il test servono almeno {1} liberi, ma ce ne sono solo {2}.\n\nScegli un file di test più piccolo oppure libera spazio sul disco.¦Недостаточно места на диске {0}: для теста нужно не меньше {1} свободного места, а доступно только {2}.\n\nВыберите тестовый файл поменьше или освободите место на диске.¦No hay espacio suficiente en la unidad {0}: la prueba necesita al menos {1} libres, pero solo hay {2}.\n\nElige un archivo de prueba más pequeño o libera espacio en el disco.
+Not initialized¦Non inizializzato¦Не инициализирован¦Sin inicializar
+Not specified¦Non specificato¦Не указано¦No especificado
+Not usable¦Non utilizzabile¦Нельзя использовать¦No utilizable
+Notes:¦Note:¦Примечания:¦Notas:
+Official website¦Sito ufficiale¦Официальный сайт¦Web oficial
+On: the disk is only read and nothing is written (apart from the initial test file). Useful for critical disks or disks you do not want to stress. It turns on by itself for critical disks.¦Acceso: il disco viene solo letto e non si scrive niente (a parte il file di prova iniziale). Utile per dischi in stato critico o da non stressare. Si accende da solo sui dischi critici.¦Включено: диск только читается, ничего не записывается (кроме исходного тестового файла). Полезно для дисков в критическом состоянии или тех, которые не хочется нагружать. Для дисков в критическом состоянии включается автоматически.¦Activado: el disco solo se lee y no se escribe nada (salvo el archivo de prueba inicial). Útil para discos en estado crítico o que no quieres forzar. Se activa solo con los discos críticos.
+Open official website¦Apri il sito ufficiale¦Открыть официальный сайт¦Abrir la web oficial
+Open report¦Apri il rapporto¦Открыть отчёт¦Abrir informe
+Opens the browser and searches for the model name only. The serial number and your data are not sent.¦Apre il browser e cerca solo il nome del modello. Il numero di serie e i tuoi dati non vengono inviati.¦Открывает браузер и ищет только название модели. Серийный номер и ваши данные не передаются.¦Abre el navegador y busca solo el nombre del modelo. No se envían el número de serie ni tus datos.
+Operational status¦Stato operativo¦Рабочее состояние¦Estado operativo
+Optimize (TRIM) drive {0}:¦Ottimizza (TRIM) l'unità {0}:¦Оптимизация (TRIM) диска {0}:¦Optimizar (TRIM) la unidad {0}:
+Over USB the practical limit is about {0:N0} MB/s ({1}), so about {2:N0} MB/s read and {3:N0} MB/s write are expected.¦Via USB il limite pratico è circa {0:N0} MB/s ({1}), quindi ci si aspettano circa {2:N0} MB/s in lettura e {3:N0} MB/s in scrittura.¦Через USB практический предел около {0:N0} MB/s ({1}), поэтому ожидается примерно {2:N0} MB/s при чтении и {3:N0} MB/s при записи.¦Por USB el límite práctico es de unos {0:N0} MB/s ({1}), así que se esperan unos {2:N0} MB/s de lectura y {3:N0} MB/s de escritura.
+Over time the SSD gets slower at writing because it does not know which blocks are free. Connected internally (SATA), TRIM works: to recover speed, connect it inside a PC and use "Run TRIM".¦Con l'uso l'SSD rallenta in scrittura perché non sa quali blocchi sono liberi. Collegato internamente (SATA) il TRIM funziona: per recuperare velocità collegalo dentro un PC e usa «Esegui TRIM».¦Со временем SSD записывает всё медленнее, потому что не знает, какие блоки свободны. При внутреннем подключении (SATA) TRIM работает: чтобы вернуть скорость, подключите диск внутри компьютера и нажмите «Выполнить TRIM».¦Con el uso, el SSD escribe cada vez más despacio porque no sabe qué bloques están libres. Conectado internamente (SATA), TRIM funciona: para recuperar velocidad, conéctalo dentro de un PC y usa «Ejecutar TRIM».
+Overview¦Panoramica¦Обзор¦Resumen
+PMR in read-only mode¦PMR in sola lettura¦PMR в режиме только чтения¦PMR en modo de solo lectura
+PROBLEM¦PROBLEMA¦ПРОБЛЕМА¦PROBLEMA
+Partition #{0} is not aligned¦La partizione #{0} non è allineata¦Раздел #{0} не выровнен¦La partición #{0} no está alineada
+Partition style¦Stile partizioni¦Стиль разделов¦Estilo de particiones
+Partition {0}¦Partizione {0}¦Раздел {0}¦Partición {0}
+Partitions¦Partizioni¦Разделы¦Particiones
+Partitions without a letter:¦Partizioni senza lettera:¦Разделы без буквы:¦Particiones sin letra:
+Percentage used¦Percentuale usata¦Израсходовано ресурса¦Porcentaje usado
+Power cycles¦Accensioni¦Циклы включения¦Ciclos de encendido
+Power-on hours¦Ore di accensione¦Часы работы¦Horas de encendido
+Predictive failure¦Guasto previsto¦Прогнозируется отказ¦Fallo previsto
+Preparing the test file on {0}:  ·  {1:0}%¦Preparazione del file di test su {0}:  ·  {1:0}%¦Подготовка тестового файла на {0}:  ·  {1:0}%¦Preparando el archivo de prueba en {0}:  ·  {1:0} %
+Preparing the test file...¦Preparazione del file di test...¦Подготовка тестового файла...¦Preparando el archivo de prueba...
+Problems found:¦Problemi rilevati:¦Обнаруженные проблемы:¦Problemas encontrados:
+Profile¦Profilo¦Профиль¦Perfil
+Profile:¦Profilo:¦Профиль:¦Perfil:
+READ¦LETTURA¦ЧТЕНИЕ¦LECTURA
+RESULT: TEST NOT COMPLETED¦ESITO: TEST NON COMPLETATO¦РЕЗУЛЬТАТ: ТЕСТ НЕ ЗАВЕРШЁН¦RESULTADO: PRUEBA NO COMPLETADA
+Random  ·  block {0}  ·  queue {1}  ·  {2} thread(s)¦Casuale  ·  blocco {0}  ·  coda {1}  ·  thread: {2}¦Случайный  ·  блок {0}  ·  очередь {1}  ·  потоков: {2}¦Aleatorio  ·  bloque {0}  ·  cola {1}  ·  hilos: {2}
+Rated life used up (Percentage Used {0}%)¦Vita nominale esaurita (Percentage Used {0}%)¦Расчётный ресурс исчерпан (Percentage Used {0}%)¦Vida útil nominal agotada (Percentage Used {0} %)
+Raw value¦Valore grezzo¦Необработанное значение¦Valor bruto
+Read¦Lettura¦Чтение¦Lectura
+Read commands¦Comandi di lettura¦Команды чтения¦Comandos de lectura
+Read only¦Solo lettura¦Только чтение¦Solo lectura
+Read {0:N0} MB/s ({1:0}% of expected, {2})¦Lettura {0:N0} MB/s ({1:0}% dell'atteso, {2})¦Чтение {0:N0} MB/s ({1:0}% от ожидаемого, {2})¦Lectura {0:N0} MB/s ({1:0} % de lo esperado, {2})
+Read-only check completed: no errors.¦Controllo in sola lettura completato: nessun errore.¦Проверка в режиме только чтения завершена: ошибок нет.¦Comprobación de solo lectura terminada: sin errores.
+Reading SMART of disk {0} ({1})...¦Lettura SMART del disco {0} ({1})...¦Чтение SMART диска {0} ({1})...¦Leyendo SMART del disco {0} ({1})...
+Reading drives...¦Lettura delle unità...¦Чтение списка дисков...¦Leyendo unidades...
+Reading information...¦Lettura delle informazioni...¦Чтение информации...¦Leyendo información...
+Reading partitions...¦Lettura delle partizioni...¦Чтение разделов...¦Leyendo particiones...
+Reading physical disks...¦Lettura dei dischi fisici...¦Чтение физических дисков...¦Leyendo discos físicos...
+Reads the whole disk, from start to end, to find unreadable or very slow areas. It is read-only: it writes nothing and does not touch your files. On big or slow disks it can take a long time (about {0} at 300 MB/s); you can stop it whenever you want.¦Legge tutto il disco, dall'inizio alla fine, per trovare zone illeggibili o molto lente. È in sola lettura: non scrive nulla e non tocca i tuoi file. Su dischi grandi o lenti può durare a lungo (circa {0} a 300 MB/s); puoi interromperla quando vuoi.¦Читает весь диск от начала до конца, чтобы найти нечитаемые или очень медленные участки. Только чтение: ничего не записывает и не трогает ваши файлы. На больших или медленных дисках это может занять много времени (около {0} при 300 MB/s); остановить проверку можно в любой момент.¦Lee todo el disco, de principio a fin, para encontrar zonas ilegibles o muy lentas. Es de solo lectura: no escribe nada y no toca tus archivos. En discos grandes o lentos puede tardar bastante (unos {0} a 300 MB/s); puedes detenerlo cuando quieras.
+Ready¦Pronto¦Готово к тесту¦Listo
+Recovery¦Ripristino¦Восстановление¦Recuperación
+Refresh disks¦Aggiorna dischi¦Обновить список дисков¦Actualizar discos
+Remaining life¦Vita residua¦Остаточный ресурс¦Vida útil restante
+Remaining life {0}%¦Vita residua {0}%¦Остаточный ресурс {0}%¦Vida útil restante {0} %
+Repair¦Ripara¦Обслуживание¦Reparar
+Reports folder¦Cartella rapporti¦Папка отчётов¦Carpeta de informes
+Restart as administrator¦Riavvia come amministratore¦Перезапустить от имени администратора¦Reiniciar como administrador
+Restore¦Ripristina¦Восстановить¦Restaurar
+Results for {0}: (best run)¦Risultati per {0}: (passaggio migliore)¦Результаты для {0}: (лучший прогон)¦Resultados de {0}: (mejor pasada)
+Results measured before the interruption:¦Risultati misurati prima dell'interruzione:¦Результаты, измеренные до остановки:¦Resultados medidos antes de la interrupción:
+Run DiskBench as administrator to read the internal health of the disk.¦Avvia DiskBench come amministratore per leggere la salute interna del disco.¦Запустите DiskBench от имени администратора, чтобы прочитать внутреннее состояние диска.¦Ejecuta DiskBench como administrador para leer la salud interna del disco.
+Run TRIM¦Esegui TRIM¦Выполнить TRIM¦Ejecutar TRIM
+Run {0} of {1}...¦Passaggio {0} di {1}...¦Прогон {0} из {1}...¦Pasada {0} de {1}...
+Running out of space slows the system down: free up some space.¦Lo spazio quasi esaurito rallenta il sistema: libera un po' di spazio.¦Нехватка места замедляет систему: освободите немного места.¦Quedarse sin espacio ralentiza el sistema: libera algo de espacio.
+Runs¦Passaggi¦Прогоны¦Pasadas
+SAT (USB enclosure)¦SAT (box USB)¦SAT (USB-корпус)¦SAT (caja USB)
+SAT ATA({0}): no SMART response¦SAT ATA({0}): nessuna risposta SMART¦SAT ATA({0}): нет ответа SMART¦SAT ATA({0}): sin respuesta SMART
+SMART attributes¦Attributi SMART¦Атрибуты SMART¦Atributos SMART
+SMART data not available¦Dati SMART non disponibili¦Данные SMART недоступны¦Datos SMART no disponibles
+SMART data not readable¦Dati SMART non leggibili¦Данные SMART не читаются¦No se pueden leer los datos SMART
+SMART data source¦Fonte dei dati SMART¦Источник данных SMART¦Origen de los datos SMART
+SMART read error:¦Errore di lettura SMART:¦Ошибка чтения SMART:¦Error al leer SMART:
+SMART read stopped: the disk did not answer within 15 seconds (possible failure or incompatible USB enclosure)¦Lettura SMART interrotta: il disco non ha risposto entro 15 secondi (possibile guasto o box USB incompatibile)¦Чтение SMART остановлено: диск не ответил за 15 секунд (возможна неисправность или несовместимый USB-корпус)¦Lectura SMART detenida: el disco no respondió en 15 segundos (posible avería o caja USB incompatible)
+SMART source¦Fonte SMART¦Источник SMART¦Origen SMART
+SPEED TEST  ·  drive {0}:¦TEST DI VELOCITÀ  ·  unità {0}:¦ТЕСТ СКОРОСТИ  ·  диск {0}:¦PRUEBA DE VELOCIDAD  ·  unidad {0}:
+SUMMARY (1 disk found)¦RIEPILOGO (1 disco trovato)¦СВОДКА (найден 1 диск)¦RESUMEN (1 disco encontrado)
+SUMMARY ({0} disks found)¦RIEPILOGO ({0} dischi trovati)¦СВОДКА (найдено дисков: {0})¦RESUMEN ({0} discos encontrados)
+Safe checks and repairs  ·  disk {0}  ·  your files are not touched¦Controlli e riparazioni sicure  ·  disco {0}  ·  i tuoi file non vengono toccati¦Безопасные проверки и исправления  ·  диск {0}  ·  ваши файлы не затрагиваются¦Comprobaciones y reparaciones seguras  ·  disco {0}  ·  tus archivos no se tocan
+Scan stopped: no problems were found in the part that was read.¦Scansione interrotta: nella parte letta non sono emersi problemi.¦Проверка остановлена: в прочитанной части проблем не найдено.¦Análisis detenido: no se han encontrado problemas en la parte leída.
+Scanning disks¦Analisi dei dischi¦Анализ дисков¦Analizando discos
+Search specs online¦Cerca specifiche online¦Найти характеристики в интернете¦Buscar especificaciones en línea
+Sectors¦Settori¦Секторы¦Sectores
+Select a disk in the left column¦Seleziona un disco nella colonna di sinistra¦Выберите диск в левой колонке¦Selecciona un disco en la columna izquierda
+Sequential  ·  block {0}  ·  queue {1}  ·  {2} thread(s)¦Sequenziale  ·  blocco {0}  ·  coda {1}  ·  thread: {2}¦Последовательный  ·  блок {0}  ·  очередь {1}  ·  потоков: {2}¦Secuencial  ·  bloque {0}  ·  cola {1}  ·  hilos: {2}
+Sequential read¦Lettura sequenziale¦Последовательное чтение¦Lectura secuencial
+Sequential write¦Scrittura sequenziale¦Последовательная запись¦Escritura secuencial
+Sequential, deep queue¦Sequenziale, coda profonda¦Последовательный, глубокая очередь¦Secuencial, cola profunda
+Sequential, single queue¦Sequenziale, coda singola¦Последовательный, одиночная очередь¦Secuencial, cola única
+Serial number¦Numero di serie¦Серийный номер¦Número de serie
+Signs of wear or errors¦Segni di usura o errori¦Признаки износа или ошибок¦Signos de desgaste o errores
+Smaller capacities may write a little slower.¦I tagli più piccoli possono scrivere un po' più lentamente.¦Модели меньшего объёма могут записывать немного медленнее.¦Las capacidades más pequeñas pueden escribir algo más despacio.
+Source:¦Fonte:¦Источник:¦Origen:
+Spare area {0}% below the {1}% threshold¦Area di riserva al {0}%, sotto la soglia del {1}%¦Резервная область {0}% — ниже порога {1}%¦Área de reserva al {0} %, por debajo del umbral del {1} %
+Speed test  ·  disk {0}  ·  drive {1}:  ·  {2} free¦Test di velocità  ·  disco {0}  ·  unità {1}:  ·  {2} liberi¦Тест скорости  ·  диск {0}  ·  раздел {1}:  ·  свободно {2}¦Prueba de velocidad  ·  disco {0}  ·  unidad {1}:  ·  {2} libres
+Speed test on drive {0}: measurements of every run¦Test di velocità sull'unità {0}: misure di ogni passaggio¦Тест скорости на диске {0}: результаты каждого прогона¦Prueba de velocidad en la unidad {0}: medidas de cada pasada
+Speed {0} (sequential read {1:N0} MB/s).¦Velocità {0} (lettura sequenziale {1:N0} MB/s).¦Скорость {0} (последовательное чтение {1:N0} MB/s).¦Velocidad {0} (lectura secuencial {1:N0} MB/s).
+Standard¦Standard¦Стандартный¦Estándar
+Standard: the 4 classic CrystalDiskMark tests, fine for any disk. NVMe: deeper queues and 16 threads to push fast NVMe SSDs (on USB disks or HDDs it slows the PC down a lot). It is picked automatically for the selected disk.¦Standard: le 4 prove classiche di CrystalDiskMark, adatte a qualsiasi disco. NVMe: code più profonde e 16 thread per spremere gli SSD NVMe veloci (su dischi USB o HDD rallenta molto il PC). Viene scelto da solo in base al disco selezionato.¦Стандартный: 4 классических теста CrystalDiskMark, подходит для любого диска. NVMe: более глубокие очереди и 16 потоков, чтобы выжать максимум из быстрых NVMe SSD (на USB-дисках и HDD сильно замедляет ПК). Выбирается автоматически для выбранного диска.¦Estándar: las 4 pruebas clásicas de CrystalDiskMark, válidas para cualquier disco. NVMe: colas más profundas y 16 hilos para exprimir los SSD NVMe rápidos (en discos USB o HDD ralentiza mucho el PC). Se elige automáticamente según el disco seleccionado.
+Start¦Avvia¦Начать¦Iniciar
+Start check¦Avvia controllo¦Начать проверку¦Iniciar comprobación
+Start scan¦Avvia scansione¦Начать сканирование¦Iniciar análisis
+Status¦Stato¦Состояние¦Estado
+Status according to Windows¦Stato secondo Windows¦Состояние по данным Windows¦Estado según Windows
+Stop¦Interrompi¦Остановить¦Detener
+Stopped¦Interrotto¦Остановлено¦Detenido
+Stopping...¦Interruzione in corso...¦Остановка...¦Deteniendo...
+Surface scan (read only)¦Scansione della superficie (sola lettura)¦Сканирование поверхности (только чтение)¦Análisis de superficie (solo lectura)
+Surface scan not run¦Scansione della superficie non eseguita¦Сканирование поверхности не выполнено¦No se ha realizado el análisis de superficie
+System disk¦Disco di sistema¦Системный диск¦Disco del sistema
+TECHNICAL DETAILS (for technicians: full SMART data and raw measurements)¦DETTAGLI TECNICI (per il tecnico: dati SMART completi e misure grezze)¦ТЕХНИЧЕСКИЕ ПОДРОБНОСТИ (для специалистов: полные данные SMART и исходные замеры)¦DETALLES TÉCNICOS (para técnicos: datos SMART completos y medidas en bruto)
+TRIM completed on drive {0}:.¦TRIM completato sull'unità {0}:.¦TRIM выполнен на диске {0}:.¦TRIM completado en la unidad {0}:.
+TRIM enabled in Windows.¦TRIM attivato in Windows.¦TRIM включён в Windows.¦TRIM activado en Windows.
+TRIM is disabled in Windows¦Il TRIM è disattivato in Windows¦TRIM отключён в Windows¦TRIM está desactivado en Windows
+TRIM is enabled in Windows¦Il TRIM è attivo in Windows¦TRIM включён в Windows¦TRIM está activado en Windows
+TRIM will be run on drive {0}: (Optimize-Volume -ReTrim, the same command used by Windows "Optimize Drives").\n\nIt tells the SSD which blocks are FREE: your files are not read, moved or changed. It may take a few minutes.¦Verrà eseguito il TRIM sull'unità {0}: (Optimize-Volume -ReTrim, lo stesso comando usato da «Ottimizza unità» di Windows).\n\nComunica all'SSD quali blocchi sono LIBERI: i tuoi file non vengono letti, spostati né modificati. Può richiedere qualche minuto.¦На диске {0}: будет выполнен TRIM (Optimize-Volume -ReTrim — та же команда, что использует «Оптимизация дисков» в Windows).\n\nОна сообщает SSD, какие блоки СВОБОДНЫ: ваши файлы не читаются, не перемещаются и не изменяются. Это может занять несколько минут.¦Se ejecutará TRIM en la unidad {0}: (Optimize-Volume -ReTrim, el mismo comando que usa «Optimizar unidades» de Windows).\n\nIndica al SSD qué bloques están LIBRES: tus archivos no se leen, no se mueven ni se modifican. Puede tardar unos minutos.
+Temperature¦Temperatura¦Температура¦Temperatura
+Temperature sensor {0}¦Sensore di temperatura {0}¦Датчик температуры {0}¦Sensor de temperatura {0}
+Temperature too high ({0} °C)¦Temperatura troppo alta ({0} °C)¦Слишком высокая температура ({0} °C)¦Temperatura demasiado alta ({0} °C)
+Test file¦File di test¦Тестовый файл¦Archivo de prueba
+Test file {0} created: {1} in {2:0.0} s ({3:0.0} MB/s)¦File di test {0} creato: {1} in {2:0.0} s ({3:0.0} MB/s)¦Тестовый файл {0} создан: {1} за {2:0.0} с ({3:0.0} MB/s)¦Archivo de prueba {0} creado: {1} en {2:0.0} s ({3:0.0} MB/s)
+Test stopped {1}: {0}.¦Test interrotto {1}: {0}.¦Тест остановлен {1}: {0}.¦Prueba detenida {1}: {0}.
+Tested with a {0} temporary file ({1} runs of {2} s per test, the best one counts). The file was deleted at the end. 1 MB/s = 1,000,000 bytes/s.¦Prova eseguita con un file temporaneo di {0} ({1} passaggi da {2} s per test, conta il migliore). Il file è stato cancellato alla fine. 1 MB/s = 1.000.000 byte/s.¦Тест выполнен с временным файлом {0} (прогонов на тест: {1} по {2} с, учитывается лучший). В конце файл удалён. 1 MB/s = 1 000 000 байт/с.¦Prueba realizada con un archivo temporal de {0} ({1} pasadas de {2} s por prueba, cuenta la mejor). El archivo se eliminó al terminar. 1 MB/s = 1.000.000 bytes/s.
+The NVMe profile uses 16 threads with queue depth 32: on USB, SATA or HDD disks it can slow the PC down a lot for the whole test.\n\nThe Standard profile is recommended for this disk. Continue anyway?¦Il profilo NVMe usa 16 thread con coda 32: su dischi USB, SATA o HDD può rallentare molto il PC per tutta la durata del test.\n\nPer questo disco è consigliato il profilo Standard. Continuare comunque?¦Профиль NVMe использует 16 потоков с глубиной очереди 32: на USB, SATA или HDD он может сильно замедлить ПК на всё время теста.\n\nДля этого диска рекомендуется стандартный профиль. Всё равно продолжить?¦El perfil NVMe usa 16 hilos con profundidad de cola 32: en discos USB, SATA o HDD puede ralentizar mucho el PC durante toda la prueba.\n\nPara este disco se recomienda el perfil Estándar. ¿Continuar de todos modos?
+The USB bridge responds slowly: further SMART attempts skipped¦Il bridge USB risponde lentamente: altri tentativi SMART saltati¦USB-мост отвечает медленно: остальные попытки чтения SMART пропущены¦El puente USB responde despacio: se omiten los demás intentos SMART
+The USB enclosure does not pass TRIM to the disk¦Il box USB non trasmette il TRIM al disco¦USB-корпус не передаёт команду TRIM на диск¦La caja USB no transmite TRIM al disco
+The Windows TRIM setting cannot be checked¦Impossibile verificare l'impostazione TRIM di Windows¦Не удаётся проверить настройку TRIM в Windows¦No se puede comprobar el ajuste de TRIM de Windows
+The bigger the file, the less the disk's internal cache matters. 1 GB is fine almost always.¦Più grande è il file, meno conta la cache interna del disco. 1 GB va bene quasi sempre.¦Чем больше файл, тем меньше влияет внутренний кэш диска. Почти всегда хватает 1 ГБ.¦Cuanto más grande sea el archivo, menos influye la caché interna del disco. 1 GB sirve casi siempre.
+The check covers health, TRIM, file system (read-only), free space, alignment and firmware.¦Il controllo verifica salute, TRIM, file system (in sola lettura), spazio libero, allineamento e firmware.¦Проверяются состояние, TRIM, файловая система (только чтение), свободное место, выравнивание и прошивка.¦La comprobación revisa la salud, TRIM, el sistema de archivos (solo lectura), el espacio libre, la alineación y el firmware.
+The check failed:¦Il controllo non è riuscito:¦Проверка не удалась:¦La comprobación ha fallado:
+The connection passes TRIM correctly.¦Il collegamento trasmette correttamente il TRIM.¦Подключение правильно передаёт TRIM.¦La conexión transmite TRIM correctamente.
+The deep-queue random tests are no faster than the single-queue ones: the USB enclosure or dock does not support command queuing (UASP) and limits random performance; connected internally the disk would be faster.¦Le prove casuali a coda profonda non sono più veloci di quelle a coda singola: il box o dock USB non supporta le code di comandi (UASP) e limita le prestazioni casuali; collegato internamente il disco andrebbe più veloce.¦Случайные тесты с глубокой очередью не быстрее тестов с одиночной очередью: USB-корпус или док-станция не поддерживает очередь команд (UASP) и ограничивает скорость случайного доступа; при внутреннем подключении диск работал бы быстрее.¦Las pruebas aleatorias con cola profunda no son más rápidas que las de cola única: la caja o el dock USB no admite colas de comandos (UASP) y limita el rendimiento aleatorio; conectado internamente, el disco iría más rápido.
+The device responds slowly: further SMART attempts skipped¦Il dispositivo risponde lentamente: altri tentativi SMART saltati¦Устройство отвечает медленно: остальные попытки чтения SMART пропущены¦El dispositivo responde despacio: se omiten los demás intentos SMART
+The disk does not report TRIM support¦Il disco non dichiara il supporto TRIM¦Диск не сообщает о поддержке TRIM¦El disco no indica que admita TRIM
+The disk firmware cannot be read through the USB enclosure¦Il firmware del disco non è leggibile attraverso il box USB¦Прошивку диска нельзя прочитать через USB-корпус¦No se puede leer el firmware del disco a través de la caja USB
+The disk has areas it cannot read: files stored there may be damaged. Copy your important data right away and replace the disk.¦Il disco ha zone che non riesce a leggere: i file che si trovano lì potrebbero essere danneggiati. Copia subito i dati importanti e sostituisci il disco.¦На диске есть участки, которые не читаются: файлы в них могут быть повреждены. Немедленно скопируйте важные данные и замените диск.¦El disco tiene zonas que no puede leer: los archivos guardados allí podrían estar dañados. Copia tus datos importantes cuanto antes y cambia el disco.
+The disk has failures or is close to breaking down.¦Il disco presenta guasti o è vicino alla rottura.¦Диск неисправен или близок к выходу из строя.¦El disco tiene averías o está a punto de fallar.
+The disk is in CRITICAL condition¦Il disco è in stato CRITICO¦Диск в КРИТИЧЕСКОМ состоянии¦El disco está en estado CRÍTICO
+The disk is in CRITICAL condition. A benchmark with writes could make it worse.\n\nContinue anyway?¦Il disco è in stato CRITICO. Un benchmark con scritture potrebbe peggiorarne le condizioni.\n\nContinuare comunque?¦Диск в КРИТИЧЕСКОМ состоянии. Тест скорости с записью может его ухудшить.\n\nВсё равно продолжить?¦El disco está en estado CRÍTICO. Un benchmark con escrituras podría empeorarlo.\n\n¿Continuar de todos modos?
+The disk is in CRITICAL condition: reading all of it puts it under stress and could make it worse.\n\nCopy your important data first. Start the scan anyway?¦Il disco è in stato CRITICO: leggerlo tutto lo mette sotto sforzo e potrebbe peggiorarne le condizioni.\n\nPrima copia i dati importanti. Avviare comunque la scansione?¦Диск в КРИТИЧЕСКОМ состоянии: полное чтение создаёт нагрузку и может его ухудшить.\n\nСначала скопируйте важные данные. Всё равно начать сканирование?¦El disco está en estado CRÍTICO: leerlo entero lo somete a esfuerzo y podría empeorarlo.\n\nCopia antes tus datos importantes. ¿Iniciar el análisis de todos modos?
+The disk is working properly: no internal parameter (SMART) reports problems.¦Il disco funziona correttamente: nessun parametro interno (SMART) segnala problemi.¦Диск работает нормально: ни один внутренний параметр (SMART) не указывает на проблемы.¦El disco funciona correctamente: ningún parámetro interno (SMART) indica problemas.
+The disk or the USB enclosure does not expose SMART data: internal health cannot be checked.¦Il disco o il box USB non espone i dati SMART: la salute interna non è verificabile.¦Диск или USB-корпус не передаёт данные SMART: проверить внутреннее состояние нельзя.¦El disco o la caja USB no ofrecen datos SMART: no se puede comprobar la salud interna.
+The disk or the controller does not expose SMART data (this happens with some USB enclosures, RAID controllers and virtual disks).¦Il disco o il controller non espone i dati SMART (succede con alcuni box USB, controller RAID e dischi virtuali).¦Диск или контроллер не передаёт данные SMART (так бывает с некоторыми USB-корпусами, RAID-контроллерами и виртуальными дисками).¦El disco o el controlador no ofrecen datos SMART (pasa con algunas cajas USB, controladoras RAID y discos virtuales).
+The disk probably has damaged sectors: copy your important data right away.¦Il disco ha probabilmente settori danneggiati: copia subito i dati importanti.¦Вероятно, на диске есть повреждённые секторы: немедленно скопируйте важные данные.¦Probablemente el disco tiene sectores dañados: copia tus datos importantes cuanto antes.
+The disk receives TRIM¦Il disco riceve il TRIM¦Диск получает команды TRIM¦El disco recibe TRIM
+The disk still works, but it shows signs of wear or errors that should be kept an eye on.¦Il disco funziona ancora, ma mostra segni di usura o errori da tenere sotto controllo.¦Диск ещё работает, но есть признаки износа или ошибки, за которыми стоит следить.¦El disco todavía funciona, pero muestra signos de desgaste o errores que conviene vigilar.
+The expected speed cannot be estimated.¦Non è possibile stimare la velocità attesa.¦Ожидаемую скорость оценить нельзя.¦No se puede estimar la velocidad esperada.
+The file system check of {0}: did not complete¦Il controllo del file system di {0}: non è stato completato¦Проверка файловой системы {0}: не завершена¦La comprobación del sistema de archivos de {0}: no se ha completado
+The file system of drive {0}: is healthy¦Il file system dell'unità {0}: è integro¦Файловая система диска {0}: в порядке¦El sistema de archivos de la unidad {0}: está en buen estado
+The health of the disk could not be read (SMART data not available).¦Non è stato possibile leggere lo stato di salute del disco (dati SMART non disponibili).¦Не удалось прочитать состояние диска (данные SMART недоступны).¦No se ha podido leer la salud del disco (datos SMART no disponibles).
+The health status cannot be determined: SMART data not available.¦Impossibile determinare lo stato di salute: dati SMART non disponibili.¦Состояние определить нельзя: данные SMART недоступны.¦No se puede determinar el estado de salud: datos SMART no disponibles.
+The result was saved in the report. Reconnect the disk and press "Refresh disks" before trying again.¦L'esito è stato registrato nel rapporto. Ricollega il disco e premi «Aggiorna dischi» prima di riprovare.¦Результат сохранён в отчёте. Подключите диск снова и нажмите «Обновить список дисков», прежде чем повторить попытку.¦El resultado se ha guardado en el informe. Vuelve a conectar el disco y pulsa «Actualizar discos» antes de intentarlo de nuevo.
+The scan failed:¦L'analisi non è riuscita:¦Анализ не удался:¦El análisis ha fallado:
+The scan requires DiskBench to run as administrator.¦La scansione richiede DiskBench avviato come amministratore.¦Для сканирования DiskBench нужно запустить от имени администратора.¦El análisis requiere ejecutar DiskBench como administrador.
+The version shown ({0}) belongs to the enclosure, not to the disk. Run DiskBench as administrator to read and check the real firmware.¦La versione mostrata ({0}) è quella del box, non del disco. Avvia DiskBench come amministratore per leggere e verificare il firmware vero.¦Показанная версия ({0}) относится к корпусу, а не к диску. Запустите DiskBench от имени администратора, чтобы прочитать и проверить настоящую прошивку.¦La versión que se muestra ({0}) es la de la caja, no la del disco. Ejecuta DiskBench como administrador para leer y comprobar el firmware real.
+The whole disk can be read without errors.¦Tutto il disco si legge senza errori.¦Весь диск читается без ошибок.¦Todo el disco se puede leer sin errores.
+This disk has no volume with a drive letter, so it cannot be tested (format it or assign a letter in Disk Management)¦Questo disco non ha un volume con lettera, quindi non si può testare (formattalo o assegna una lettera da Gestione disco)¦На этом диске нет тома с буквой, поэтому протестировать его нельзя (отформатируйте его или назначьте букву в «Управлении дисками»)¦Este disco no tiene ningún volumen con letra, así que no se puede probar (formatéalo o asígnale una letra en Administración de discos)
+This disk is a version made for PC manufacturers: firmware updates are on the computer maker's website (Dell, HP, Lenovo, ASUS...), in the driver section for your model, and are installed with their update tool.¦Questo disco è una versione per produttori di PC: gli aggiornamenti firmware si trovano sul sito del produttore del computer (Dell, HP, Lenovo, ASUS...), nella sezione driver del tuo modello, e si installano con il loro programma di aggiornamento.¦Это версия диска для производителей ПК: обновления прошивки размещены на сайте производителя компьютера (Dell, HP, Lenovo, ASUS...) в разделе драйверов для вашей модели и устанавливаются их программой обновления.¦Este disco es una versión para fabricantes de PC: las actualizaciones de firmware están en la web del fabricante del ordenador (Dell, HP, Lenovo, ASUS...), en la sección de controladores de tu modelo, y se instalan con su herramienta de actualización.
+This usually happens after a hard shutdown or removal without "Safely Remove". Run the check below: if it finds errors, follow the instructions.¦Di solito succede dopo uno spegnimento brusco o una rimozione senza «Rimozione sicura». Esegui il controllo qui sotto: se trova errori, segui le indicazioni.¦Обычно это бывает после внезапного выключения или извлечения без «Безопасного извлечения». Запустите проверку ниже: если она найдёт ошибки, следуйте инструкциям.¦Suele ocurrir tras un apagado brusco o al quitar el disco sin «Quitar hardware de forma segura». Ejecuta la comprobación de abajo: si encuentra errores, sigue las indicaciones.
+This version is not in DiskBench's list of defective firmware. To find out whether a newer version exists, use {0}: update only if the manufacturer recommends it for your disk.¦Questa versione non è nell'elenco dei firmware difettosi di DiskBench. Per sapere se esiste una versione più recente usa {0}: aggiorna solo se il produttore lo consiglia per il tuo disco.¦Этой версии нет в списке проблемных прошивок DiskBench. Чтобы узнать, есть ли более новая версия, воспользуйтесь: {0}. Обновляйте, только если производитель рекомендует это для вашего диска.¦Esta versión no está en la lista de firmware defectuoso de DiskBench. Para saber si hay una versión más reciente, usa {0}: actualiza solo si el fabricante lo recomienda para tu disco.
+Threshold¦Soglia¦Порог¦Umbral
+Time above critical temp.¦Tempo oltre temp. critica¦Время выше крит. темп.¦Tiempo sobre temp. crítica
+Time above warning temp.¦Tempo oltre temp. di avviso¦Время выше предупр. темп.¦Tiempo sobre temp. de aviso
+Too many unreadable areas in a row: scan stopped so as not to stress the disk.¦Troppe zone illeggibili consecutive: scansione interrotta per non stressare il disco.¦Слишком много нечитаемых участков подряд: сканирование остановлено, чтобы не нагружать диск.¦Demasiadas zonas ilegibles seguidas: análisis detenido para no forzar el disco.
+Total data read¦Dati letti in totale¦Всего прочитано¦Total de datos leídos
+Total data written¦Dati scritti in totale¦Всего записано¦Total de datos escritos
+Transport not available¦Trasporto non disponibile¦Транспорт недоступен¦Transporte no disponible
+Type¦Tipo¦Тип¦Tipo
+Typical causes: a USB enclosure or adapter that resets under load, a faulty cable or insufficient power (try another USB port, preferably at the back, or a powered hub). A faulty disk can cause it too.¦Cause tipiche: box o adattatore USB che si resetta sotto carico, cavo difettoso o alimentazione insufficiente (prova un'altra porta USB, meglio posteriore, o un hub alimentato). Anche un disco difettoso può provocarlo.¦Типичные причины: USB-корпус или адаптер, который сбрасывается под нагрузкой, неисправный кабель или нехватка питания (попробуйте другой USB-порт, лучше на задней панели, или хаб с отдельным питанием). Причиной может быть и неисправный диск.¦Causas habituales: una caja o un adaptador USB que se reinicia con carga, un cable defectuoso o falta de alimentación (prueba otro puerto USB, mejor uno trasero, o un hub con alimentación). Un disco defectuoso también puede provocarlo.
+Typical causes: faulty disk, unstable USB enclosure or adapter, cable or insufficient power. Windows may stay sluggish until the device is reset.¦Cause tipiche: disco difettoso, box o adattatore USB instabile, cavo o alimentazione insufficiente. Windows può restare rallentato finché il dispositivo non viene reimpostato.¦Типичные причины: неисправный диск, нестабильный USB-корпус или адаптер, кабель или нехватка питания. Windows может тормозить, пока устройство не будет сброшено.¦Causas habituales: disco defectuoso, caja o adaptador USB inestable, cable o falta de alimentación. Windows puede ir lento hasta que el dispositivo se reinicie.
+UNKNOWN¦SCONOSCIUTO¦НЕИЗВЕСТНО¦DESCONOCIDO
+USB flash drive or memory card: SMART skipped for safety (these devices have no SMART and some of them freeze)¦Chiavetta USB o scheda di memoria: lettura SMART saltata per sicurezza (questi dispositivi non hanno SMART e alcuni si bloccano)¦USB-флешка или карта памяти: чтение SMART пропущено для безопасности (у таких устройств нет SMART, а некоторые из них зависают)¦Memoria USB o tarjeta de memoria: se omite SMART por seguridad (estos dispositivos no tienen SMART y algunos se bloquean)
+USB limit included¦limite USB compreso¦с учётом ограничения USB¦límite USB incluido
+Unexpected error:¦Errore imprevisto:¦Непредвиденная ошибка:¦Error inesperado:
+Unhealthy¦Non integro¦Неисправен¦Con problemas
+Uninstall DiskBench¦Disinstallazione di DiskBench¦Удаление DiskBench¦Desinstalar DiskBench
+Uninstall DiskBench?\n\nReports you already saved (Documents\DiskBench Reports) are not deleted.¦Disinstallare DiskBench?\n\nI rapporti già salvati (Documenti\DiskBench Reports) non vengono cancellati.¦Удалить DiskBench?\n\nСохранённые отчёты (Документы\DiskBench Reports) не удаляются.¦¿Desinstalar DiskBench?\n\nLos informes que ya guardaste (Documentos\DiskBench Reports) no se borran.
+Unknown¦Sconosciuto¦Неизвестно¦Desconocido
+Unreadable areas at:¦Zone illeggibili a:¦Нечитаемые участки на отметках:¦Zonas ilegibles en:
+Unsafe shutdowns¦Spegnimenti non sicuri¦Небезопасные выключения¦Apagados no seguros
+Useful if the SSD writes slowly: it tells the disk which blocks are free so it can reorganize them.¦Utile se l'SSD scrive lentamente: comunica al disco quali blocchi sono liberi così può riorganizzarli.¦Полезно, если SSD медленно записывает: диск узнаёт, какие блоки свободны, и может их реорганизовать.¦Útil si el SSD escribe despacio: le indica al disco qué bloques están libres para que pueda reorganizarlos.
+VERDICT:¦GIUDIZIO:¦ВЫВОД:¦VEREDICTO:
+VOLUMES (partitions with a drive letter)¦VOLUMI (partizioni con lettera)¦ТОМА (разделы с буквой)¦VOLÚMENES (particiones con letra)
+Verdict¦Giudizio¦Вывод¦Veredicto
+Virtual¦Virtuale¦Виртуальный¦Virtual
+Volume {0}:¦Volume {0}:¦Том {0}:¦Volumen {0}:
+Volumes¦Volumi¦Тома¦Volúmenes
+WARNING¦ATTENZIONE¦ВНИМАНИЕ¦AVISO
+WARNING: during the test Windows had to reset the connection to the disk {0} time(s). This is usually caused by the USB enclosure or adapter, the cable or the port (not enough power); less often by the disk itself. With every reset the PC may seem frozen for a few seconds and the results may come out lower than they really are. Try another USB port (preferably at the back), another cable or another enclosure.¦ATTENZIONE: durante il test Windows ha dovuto reimpostare il collegamento con il disco (volte: {0}). Di solito la causa è il box o l'adattatore USB, il cavo o la porta (alimentazione insufficiente); più raramente il disco. A ogni reset il PC può sembrare bloccato per alcuni secondi e i risultati possono risultare più bassi del reale. Prova un'altra porta USB (meglio posteriore), un altro cavo o un altro box.¦ВНИМАНИЕ: во время теста Windows пришлось сбрасывать подключение к диску (раз: {0}). Обычно причина в USB-корпусе или адаптере, кабеле или порте (не хватает питания), реже — в самом диске. При каждом сбросе ПК может на несколько секунд зависать, а результаты могут оказаться ниже реальных. Попробуйте другой USB-порт (лучше на задней панели), другой кабель или другой корпус.¦AVISO: durante la prueba Windows tuvo que reiniciar la conexión con el disco (veces: {0}). Normalmente la causa es la caja o el adaptador USB, el cable o el puerto (alimentación insuficiente); con menos frecuencia, el propio disco. Con cada reinicio el PC puede parecer bloqueado unos segundos y los resultados pueden salir más bajos de lo real. Prueba otro puerto USB (mejor uno trasero), otro cable u otra caja.
+WARNING: invalid checksum¦ATTENZIONE: checksum non valido¦ВНИМАНИЕ: неверная контрольная сумма¦AVISO: suma de comprobación no válida
+WARNING: the test was stopped before the end, results are partial.¦ATTENZIONE: il test è stato interrotto prima della fine, i risultati sono parziali.¦ВНИМАНИЕ: тест остановлен до завершения, результаты неполные.¦AVISO: la prueba se detuvo antes de terminar, los resultados son parciales.
+WARNING: writing ({0:N0} MB/s) is much slower than reading. On an SSD this is typical when it is almost full, heavily worn or does not receive TRIM (common with USB enclosures); if the disk is almost new it may be faulty.¦ATTENZIONE: la scrittura ({0:N0} MB/s) è molto più lenta della lettura. Su un SSD è tipico quando è quasi pieno, molto usurato o non riceve il TRIM (succede spesso con i box USB); se il disco è quasi nuovo potrebbe essere difettoso.¦ВНИМАНИЕ: запись ({0:N0} MB/s) намного медленнее чтения. Для SSD это типично, когда он почти заполнен, сильно изношен или не получает TRIM (часто бывает с USB-корпусами); если диск почти новый, он может быть неисправен.¦AVISO: la escritura ({0:N0} MB/s) es mucho más lenta que la lectura. En un SSD es habitual cuando está casi lleno, muy desgastado o no recibe TRIM (pasa a menudo con cajas USB); si el disco es casi nuevo, podría estar defectuoso.
+WARNING: {0} USB/disk connection resets¦ATTENZIONE: reset del collegamento USB/disco: {0}¦ВНИМАНИЕ: сбросов подключения USB/диска: {0}¦AVISO: reinicios de la conexión USB/disco: {0}
+WHAT TO DO:¦COSA FARE:¦ЧТО ДЕЛАТЬ:¦QUÉ HACER:
+WMI SMART not available:¦SMART via WMI non disponibile:¦SMART через WMI недоступен:¦SMART por WMI no disponible:
+WMI SMART: disk not listed by Windows¦SMART via WMI: disco non elencato da Windows¦SMART через WMI: Windows не показывает этот диск¦SMART por WMI: Windows no muestra este disco
+WRITE¦SCRITTURA¦ЗАПИСЬ¦ESCRITURA
+Wait until the current operation is finished.¦Attendi la fine dell'operazione in corso.¦Дождитесь окончания текущей операции.¦Espera a que termine la operación en curso.
+Warning¦Avviso¦Предупреждение¦Advertencia
+What to do: 1) copy your important data to another disk; 2) open Command Prompt as administrator and run  chkdsk {0}: /f¦Cosa fare: 1) copia i dati importanti su un altro disco; 2) apri il Prompt dei comandi come amministratore ed esegui  chkdsk {0}: /f¦Что делать: 1) скопируйте важные данные на другой диск; 2) откройте командную строку от имени администратора и выполните  chkdsk {0}: /f¦Qué hacer: 1) copia tus datos importantes a otro disco; 2) abre el Símbolo del sistema como administrador y ejecuta  chkdsk {0}: /f
+Windows considers the disk healthy, but the SMART data cannot be read, so this is only a partial assessment.¦Windows considera il disco integro, ma i dati SMART non sono leggibili: la valutazione è parziale.¦Windows считает диск исправным, но данные SMART не читаются, поэтому оценка неполная.¦Windows considera que el disco está bien, pero no se pueden leer los datos SMART, así que la valoración es parcial.
+Windows considers the disk healthy, but the SMART data cannot be read.¦Windows considera il disco integro, ma i dati SMART non sono leggibili.¦Windows считает диск исправным, но данные SMART не читаются.¦Windows considera que el disco está bien, pero no se pueden leer los datos SMART.
+Windows did not accept the change.¦Windows non ha accettato la modifica.¦Windows не принял изменение.¦Windows no ha aceptado el cambio.
+Windows did not answer the request.¦Windows non ha risposto alla richiesta.¦Windows не ответил на запрос.¦Windows no ha respondido a la solicitud.
+Windows error {0}¦errore di Windows {0}¦ошибка Windows {0}¦error de Windows {0}
+Windows flagged drive {0}: to be checked¦Windows ha segnato l'unità {0}: come da controllare¦Windows пометил диск {0}: для проверки¦Windows ha marcado la unidad {0}: para revisarla
+Windows found inconsistencies in the file system structure. DiskBench does NOT fix them on its own, so your files are never put at risk.¦Windows ha trovato incongruenze nella struttura del file system. DiskBench NON le corregge da solo, così i tuoi file non vengono mai messi a rischio.¦Windows обнаружил несоответствия в структуре файловой системы. DiskBench НЕ исправляет их самостоятельно, чтобы никогда не рисковать вашими файлами.¦Windows ha encontrado incoherencias en la estructura del sistema de archivos. DiskBench NO las corrige por su cuenta, para no poner nunca en riesgo tus archivos.
+Windows regularly tells the SSD which blocks are free.¦Windows comunica regolarmente all'SSD quali blocchi sono liberi.¦Windows регулярно сообщает SSD, какие блоки свободны.¦Windows le indica regularmente al SSD qué bloques están libres.
+Windows reliability counters¦Contatori di affidabilità di Windows¦Счётчики надёжности Windows¦Contadores de fiabilidad de Windows
+Windows reliability counters not available¦Contatori di affidabilità di Windows non disponibili¦Счётчики надёжности Windows недоступны¦Contadores de fiabilidad de Windows no disponibles
+Windows reliability counters:¦Contatori di affidabilità di Windows:¦Счётчики надёжности Windows:¦Contadores de fiabilidad de Windows:
+Windows reports the health status: Unhealthy¦Windows segnala lo stato di salute: Non integro¦Windows сообщает о состоянии: неисправен¦Windows indica el estado de salud: con problemas
+Windows reports the health status: Warning¦Windows segnala lo stato di salute: Avviso¦Windows сообщает о состоянии: предупреждение¦Windows indica el estado de salud: advertencia
+Windows status¦Stato Windows¦Состояние в Windows¦Estado en Windows
+Windows: uncorrected read errors = {0}¦Windows: errori di lettura non corretti = {0}¦Windows: неисправленных ошибок чтения = {0}¦Windows: errores de lectura no corregidos = {0}
+Windows: uncorrected write errors = {0}¦Windows: errori di scrittura non corretti = {0}¦Windows: неисправленных ошибок записи = {0}¦Windows: errores de escritura no corregidos = {0}
+Without TRIM, SSDs get slower at writing and wear out faster.¦Senza TRIM gli SSD rallentano in scrittura e si usurano di più.¦Без TRIM SSD медленнее записывают и быстрее изнашиваются.¦Sin TRIM, los SSD escriben más despacio y se desgastan antes.
+Without TRIM, write performance drops over time.¦Senza TRIM le prestazioni in scrittura calano col tempo.¦Без TRIM скорость записи со временем падает.¦Sin TRIM, el rendimiento de escritura baja con el tiempo.
+Without a reference value the live comparison is not available.¦Senza un valore di riferimento il confronto in diretta non è disponibile.¦Без эталонного значения сравнение в реальном времени недоступно.¦Sin un valor de referencia, la comparación en directo no está disponible.
+Without administrator rights many checks and the surface scan are not available. Use "Restart as administrator" in the sidebar.¦Senza privilegi di amministratore molti controlli e la scansione della superficie non sono disponibili. Usa «Riavvia come amministratore» nella barra laterale.¦Без прав администратора многие проверки и сканирование поверхности недоступны. Нажмите «Перезапустить от имени администратора» на боковой панели.¦Sin permisos de administrador, muchas comprobaciones y el análisis de superficie no están disponibles. Usa «Reiniciar como administrador» en la barra lateral.
+Without administrator rights the SMART data cannot be read.¦Senza privilegi di amministratore i dati SMART non sono leggibili.¦Без прав администратора данные SMART не читаются.¦Sin permisos de administrador no se pueden leer los datos SMART.
+Working...¦In corso...¦Выполняется...¦En curso...
+Worst¦Peggiore¦Худшее¦Peor
+Write¦Scrittura¦Запись¦Escritura
+Write commands¦Comandi di scrittura¦Команды записи¦Comandos de escritura
+Write {0:N0} MB/s ({1:0}% of expected, {2})¦Scrittura {0:N0} MB/s ({1:0}% dell'atteso, {2})¦Запись {0:N0} MB/s ({1:0}% от ожидаемого, {2})¦Escritura {0:N0} MB/s ({1:0} % de lo esperado, {2})
+Yes¦Sì¦Да¦Sí
+Your files are safe¦I tuoi file sono al sicuro¦Ваши файлы в безопасности¦Tus archivos están a salvo
+about {0:0.#} days¦circa {0:0.#} giorni¦около {0:0.#} дн.¦unos {0:0.#} días
+about {0:0.0} years¦circa {0:0.0} anni¦около {0:0.0} г.¦unos {0:0.0} años
+about {0:0} days¦circa {0:0} giorni¦около {0:0} дн.¦unos {0:0} días
+about {0:0} months¦circa {0:0} mesi¦около {0:0} мес.¦unos {0:0} meses
+access denied¦accesso negato¦доступ запрещён¦acceso denegado
+administrator¦amministratore¦администратор¦administrador
+advanced wear¦usura avanzata¦сильный износ¦desgaste avanzado
+after 5184 power-on hours the disk freezes every hour¦dopo 5184 ore di accensione il disco si blocca ogni ora¦после 5184 часов работы диск зависает каждый час¦después de 5184 horas de encendido el disco se bloquea cada hora
+after a sudden power loss the disk may show up as 8 MB and lose data (320 series)¦dopo uno spegnimento improvviso il disco può apparire da 8 MB e perdere i dati (serie 320)¦после внезапного отключения питания диск может определяться как 8 МБ и терять данные (серия 320)¦tras un corte de corriente repentino el disco puede aparecer como de 8 MB y perder datos (serie 320)
+almost used up¦quasi esaurita¦почти исчерпан¦casi agotada
+as expected¦in linea¦в норме¦según lo esperado
+avg lat.¦lat. media¦сред. задержка¦lat. media
+back up your data as soon as possible and consider replacing the disk; check it again in a few weeks.¦fai al più presto una copia dei dati e valuta la sostituzione del disco; ricontrollalo tra qualche settimana.¦как можно скорее сделайте резервную копию данных и подумайте о замене диска; проверьте его снова через несколько недель.¦haz cuanto antes una copia de seguridad y plantéate cambiar el disco; vuelve a revisarlo dentro de unas semanas.
+below expectations¦sotto le attese¦ниже ожидаемого¦por debajo de lo esperado
+block {0}, queue {1}, threads {2}¦blocco {0}, coda {1}, thread {2}¦блок {0}, очередь {1}, потоков {2}¦bloque {0}, cola {1}, hilos {2}
+copy your important data to another device RIGHT AWAY and replace the disk.¦copia SUBITO i dati importanti su un altro supporto e sostituisci il disco.¦НЕМЕДЛЕННО скопируйте важные данные на другое устройство и замените диск.¦copia tus datos importantes a otro dispositivo YA MISMO y cambia el disco.
+copying a single file¦copia di un singolo file¦копирование одного файла¦copia de un solo archivo
+copying big files¦copia di file grandi¦копирование больших файлов¦copia de archivos grandes
+device hardware error¦errore hardware del dispositivo¦аппаратная ошибка устройства¦error de hardware del dispositivo
+device input/output error¦errore di input/output del dispositivo¦ошибка ввода-вывода устройства¦error de entrada/salida del dispositivo
+disk¦disco¦диск¦disco
+disk full¦disco pieno¦диск заполнен¦disco lleno
+done¦completato¦выполнено¦completado
+during the scan¦durante la scansione¦во время сканирования¦durante el análisis
+during the {0} read test¦durante il test {0} in lettura¦во время теста чтения {0}¦durante la prueba de lectura {0}
+during the {0} write test¦durante il test {0} in scrittura¦во время теста записи {0}¦durante la prueba de escritura {0}
+error¦errore¦ошибка¦error
+error in the data read or written (possible damaged sectors)¦errore nei dati letti o scritti (possibili settori danneggiati)¦ошибка в прочитанных или записанных данных (возможны повреждённые секторы)¦error en los datos leídos o escritos (posibles sectores dañados)
+estimate¦stima¦оценка¦estimación
+estimate: F1 counter in 512-byte sectors¦stima: contatore F1 in settori da 512 byte¦оценка: счётчик F1 в секторах по 512 байт¦estimación: contador F1 en sectores de 512 bytes
+estimate: F1 counter in GB¦stima: contatore F1 in GB¦оценка: счётчик F1 в ГБ¦estimación: contador F1 en GB
+excellent¦ottima¦отличный¦excelente
+failed¦non riuscito¦не удалось¦fallido
+good¦buona¦хороший¦buena
+heavy work, many programs at once¦lavoro pesante, molti programmi insieme¦тяжёлая нагрузка, много программ одновременно¦trabajo pesado, muchos programas a la vez
+highest recorded {0} °C¦massima registrata {0} °C¦максимум за всё время {0} °C¦máxima registrada {0} °C
+highest {0} °C¦massima {0} °C¦максимум {0} °C¦máxima {0} °C
+in {0} min {1:00} s¦in {0} min {1:00} s¦за {0} мин {1:00} с¦en {0} min {1:00} s
+invalid checksum¦checksum non valido¦неверная контрольная сумма¦suma de comprobación no válida
+logical {0} B · physical {1}¦logico {0} B · fisico {1}¦логический {0} Б · физический {1}¦lógico {0} B · físico {1}
+low¦bassa¦низкий¦baja
+max¦massima¦макс.¦máx.
+media in read-only mode¦supporto in sola lettura¦носитель в режиме только чтения¦soporte en modo de solo lectura
+no answer from Windows¦nessuna risposta da Windows¦Windows не ответил¦sin respuesta de Windows
+no slow areas¦nessuna zona lenta¦медленных участков нет¦ninguna zona lenta
+no unreadable areas¦nessuna zona illeggibile¦нечитаемых участков нет¦ninguna zona ilegible
+none¦nessuno¦нет¦ninguno
+normal¦normale¦нормальная¦normal
+not available¦non disponibile¦недоступно¦no disponible
+not enough space¦spazio insufficiente¦недостаточно места¦espacio insuficiente
+not run (read only)¦non eseguito (solo lettura)¦не выполнялось (только чтение)¦no realizado (solo lectura)
+opens in the browser; DiskBench sends no data¦si apre nel browser; DiskBench non invia dati¦открывается в браузере; DiskBench не передаёт данные¦se abre en el navegador; DiskBench no envía datos
+read¦lettura¦чтение¦lectura
+read only¦solo lettura¦только чтение¦solo lectura
+read {0:N0} MB/s out of ~{1:N0} expected ({2:0}%, {3})¦lettura {0:N0} MB/s su ~{1:N0} attesi ({2:0}%, {3})¦чтение {0:N0} MB/s из ~{1:N0} ожидаемых ({2:0}%, {3})¦lectura {0:N0} MB/s de ~{1:N0} esperados ({2:0} %, {3})
+reallocated {0} · pending {1} · unreadable {2}¦riallocati {0} · in attesa {1} · illeggibili {2}¦переназначено {0} · ожидают {1} · нечитаемых {2}¦reasignados {0} · pendientes {1} · ilegibles {2}
+results saved in the report¦risultati salvati nel rapporto¦результаты сохранены в отчёте¦resultados guardados en el informe
+run {0} of {1}¦passaggio {0} di {1}¦прогон {0} из {1}¦pasada {0} de {1}
+serial¦seriale¦серийный номер¦n.º de serie
+spare below threshold¦spare sotto soglia¦резерв ниже порога¦reserva por debajo del umbral
+speed is unstable from one run to the next¦velocità instabile tra un passaggio e l'altro¦скорость нестабильна от прогона к прогону¦la velocidad varía mucho de una pasada a otra
+stalls up to {0}: the disk paused for a moment¦blocchi fino a {0}: il disco si è fermato per un attimo¦задержки до {0}: диск на мгновение останавливался¦bloqueos de hasta {0}: el disco se ha detenido un momento
+starting Windows and programs¦avvio di Windows e dei programmi¦запуск Windows и программ¦arranque de Windows y de los programas
+stopped¦interrotto¦остановлено¦detenido
+temperature above threshold¦temperatura oltre la soglia¦температура выше порога¦temperatura por encima del umbral
+test stopped¦test interrotto¦тест остановлен¦prueba detenida
+the disk is no longer ready¦il disco non è più pronto¦диск больше не готов¦el disco ya no está listo
+the disk manufacturer's website¦il sito del produttore del disco¦сайт производителя диска¦la web del fabricante del disco
+the disk stopped responding (timeout)¦il disco ha smesso di rispondere (timeout)¦диск перестал отвечать (тайм-аут)¦el disco ha dejado de responder (tiempo de espera agotado)
+the disk was disconnected¦il disco si è scollegato¦диск отключился¦el disco se ha desconectado
+the official {0} tool ({1})¦lo strumento ufficiale {0} ({1})¦официальная программа {0} ({1})¦la herramienta oficial {0} ({1})
+the {0} support page¦la pagina di supporto {0}¦страница поддержки {0}¦la página de soporte de {0}
+timed out¦tempo scaduto¦время ожидания истекло¦tiempo de espera agotado
+too high¦troppo alta¦слишком высокая¦demasiado alta
+typical SATA SSD value, model not in the built-in list¦valore tipico di un SSD SATA, modello non presente nell'elenco interno¦типичное значение для SATA SSD, модели нет во встроенном списке¦valor típico de un SSD SATA, modelo no incluido en la lista interna
+typical hard disk value, at the start of the disk¦valore tipico di un hard disk, all'inizio del disco¦типичное значение для жёсткого диска, в начале диска¦valor típico de un disco duro, al principio del disco
+typical of a PCIe 3.0 NVMe SSD¦tipica di un SSD NVMe PCIe 3.0¦типична для NVMe SSD PCIe 3.0¦típica de un SSD NVMe PCIe 3.0
+typical of a PCIe 4.0 NVMe SSD¦tipica di un SSD NVMe PCIe 4.0¦типична для NVMe SSD PCIe 4.0¦típica de un SSD NVMe PCIe 4.0
+typical of a PCIe 5.0 NVMe SSD¦tipica di un SSD NVMe PCIe 5.0¦типична для NVMe SSD PCIe 5.0¦típica de un SSD NVMe PCIe 5.0
+typical of a SATA SSD¦tipica di un SSD SATA¦типична для SATA SSD¦típica de un SSD SATA
+typical of a fast HDD or of an SSD on a slow USB connection¦tipica di un HDD veloce o di un SSD su un collegamento USB lento¦типична для быстрого HDD или SSD на медленном USB-подключении¦típica de un HDD rápido o de un SSD con una conexión USB lenta
+typical of a mechanical hard disk (HDD)¦tipica di un hard disk meccanico (HDD)¦типична для механического жёсткого диска (HDD)¦típica de un disco duro mecánico (HDD)
+typical of an entry-level NVMe SSD or a fast external USB SSD¦tipica di un SSD NVMe di fascia base o di un SSD esterno USB veloce¦типична для бюджетного NVMe SSD или быстрого внешнего USB SSD¦típica de un SSD NVMe de gama básica o de un SSD externo USB rápido
+typical value of a {0} rpm hard disk, at the start of the disk¦valore tipico di un hard disk da {0} giri/min, all'inizio del disco¦типичное значение для жёсткого диска на {0} об/мин, в начале диска¦valor típico de un disco duro de {0} rpm, al principio del disco
+unknown¦sconosciuto¦неизвестно¦desconocido
+unknown disk type¦tipo di disco sconosciuto¦неизвестный тип диска¦tipo de disco desconocido
+unstable connection¦collegamento instabile¦нестабильное подключение¦conexión inestable
+very low, typical of a cheap USB flash drive or a disk with problems¦molto bassa, tipica di una chiavetta USB economica o di un disco con problemi¦очень низкая, типична для дешёвой USB-флешки или проблемного диска¦muy baja, típica de una memoria USB barata o de un disco con problemas
+volatile memory backup failed¦backup della memoria volatile non riuscito¦сбой резервного копирования энергозависимой памяти¦error en la copia de seguridad de la memoria volátil
+warm¦calda¦повышенная¦alta
+well below expectations¦molto sotto le attese¦намного ниже ожидаемого¦muy por debajo de lo esperado
+while creating the test file¦durante la creazione del file di test¦при создании тестового файла¦al crear el archivo de prueba
+while starting the scan¦all'avvio della scansione¦при запуске сканирования¦al iniciar el análisis
+with earlier versions reading old data becomes very slow¦con le versioni precedenti la lettura dei dati vecchi diventa molto lenta¦в более ранних версиях чтение старых данных становится очень медленным¦con las versiones anteriores, la lectura de datos antiguos se vuelve muy lenta
+with this version some disks suddenly switch to read-only mode¦con questa versione alcuni dischi passano all'improvviso in sola lettura¦с этой версией некоторые диски внезапно переходят в режим только чтения¦con esta versión algunos discos pasan de repente a modo de solo lectura
+with this version the disk health drops very quickly¦con questa versione la salute del disco cala molto rapidamente¦с этой версией состояние диска очень быстро ухудшается¦con esta versión la salud del disco baja muy rápido
+write¦scrittura¦запись¦escritura
+write {0:N0} MB/s out of ~{1:N0} expected ({2:0}%, {3})¦scrittura {0:N0} MB/s su ~{1:N0} attesi ({2:0}%, {3})¦запись {0:N0} MB/s из ~{1:N0} ожидаемых ({2:0}%, {3})¦escritura {0:N0} MB/s de ~{1:N0} esperados ({2:0} %, {3})
+writing slows down: disk cache full or overheating¦la scrittura rallenta: cache del disco esaurita o surriscaldamento¦запись замедляется: кэш диска заполнен или перегрев¦la escritura se ralentiza: caché del disco llena o sobrecalentamiento
+{0:0.0}%  ·  {1} of {2}  ·  {3:N0} MB/s  ·  unreadable areas {4}  ·  slow areas {5}  ·  about {6} left¦{0:0.0}%  ·  {1} di {2}  ·  {3:N0} MB/s  ·  zone illeggibili {4}  ·  zone lente {5}  ·  mancano circa {6}¦{0:0.0}%  ·  {1} из {2}  ·  {3:N0} MB/s  ·  нечитаемых участков {4}  ·  медленных участков {5}  ·  осталось около {6}¦{0:0.0} %  ·  {1} de {2}  ·  {3:N0} MB/s  ·  zonas ilegibles {4}  ·  zonas lentas {5}  ·  faltan unos {6}
+{0:0} s¦{0:0} s¦{0:0} с¦{0:0} s
+{0:0}% of expected (~{1:N0} MB/s)  ·  {2}¦{0:0}% dell'atteso (~{1:N0} MB/s)  ·  {2}¦{0:0}% от ожидаемого (~{1:N0} MB/s)  ·  {2}¦{0:0} % de lo esperado (~{1:N0} MB/s)  ·  {2}
+{0:0}% used¦{0:0}% occupato¦занято {0:0}%¦{0:0} % ocupado
+{0:N0} IOPS  ·  latency {1}¦{0:N0} IOPS  ·  latenza {1}¦{0:N0} IOPS  ·  задержка {1}¦{0:N0} IOPS  ·  latencia {1}
+{0:N0} hours ({1} of operation)¦{0:N0} ore ({1} di funzionamento)¦{0:N0} ч ({1} работы)¦{0:N0} horas ({1} de funcionamiento)
+{0:N0} integrity errors¦{0:N0} errori di integrità¦ошибок целостности: {0:N0}¦{0:N0} errores de integridad
+{0:N0} units¦{0:N0} unità¦{0:N0} ед.¦{0:N0} unidades
+{0} B logical  ·  {1}¦{0} B logico  ·  {1}¦логический {0} Б  ·  {1}¦{0} B lógico  ·  {1}
+{0} B physical¦{0} B fisico¦физический {0} Б¦{0} B físico
+{0} free ({1:0}% used)¦{0} liberi ({1:0}% occupato)¦свободно {0} (занято {1:0}%)¦{0} libres ({1:0} % ocupado)
+{0} free of {1}¦{0} liberi su {1}¦свободно {0} из {1}¦{0} libres de {1}
+{0} h {1:00} min¦{0} h {1:00} min¦{0} ч {1:00} мин¦{0} h {1:00} min
+{0} min {1:00} s¦{0} min {1:00} s¦{0} мин {1:00} с¦{0} min {1:00} s
+{0} read out of {1} in {2} (average {3:N0} MB/s)¦{0} letti su {1} in {2} (media {3:N0} MB/s)¦прочитано {0} из {1} за {2} (в среднем {3:N0} MB/s)¦{0} leídos de {1} en {2} (media {3:N0} MB/s)
+{0} slow areas (over {1} ms)¦{0} zone lente (oltre {1} ms)¦медленных участков: {0} (более {1} мс)¦{0} zonas lentas (más de {1} ms)
+{0} unreadable areas¦{0} zone illeggibili¦нечитаемых участков: {0}¦{0} zonas ilegibles
+{0}%  (threshold {1}%)¦{0}%  (soglia {1}%)¦{0}%  (порог {1}%)¦{0} %  (umbral {1} %)
+{0}, manufacturer specs¦{0}, dati del produttore¦{0}, данные производителя¦{0}, datos del fabricante
+{0}: read up to {1:N0} MB/s, write up to {2:N0} MB/s.¦{0}: lettura fino a {1:N0} MB/s, scrittura fino a {2:N0} MB/s.¦{0}: чтение до {1:N0} MB/s, запись до {2:N0} MB/s.¦{0}: lectura de hasta {1:N0} MB/s, escritura de hasta {2:N0} MB/s.
+
+# ---- Linux version
+Typical causes: faulty disk, unstable USB enclosure or adapter, cable or insufficient power.¦Cause tipiche: disco difettoso, box o adattatore USB instabile, cavo o alimentazione insufficiente.¦Типичные причины: неисправный диск, нестабильный USB-корпус или адаптер, кабель или нехватка питания.¦Causas habituales: disco defectuoso, caja o adaptador USB inestable, cable o falta de alimentación.
+{0} is not ready (disconnected or no media).¦{0} non è pronto (scollegato o senza supporto).¦{0} не готов (отключён или нет носителя).¦{0} no está listo (desconectado o sin soporte).
+Not enough free space on {0}: the test needs at least {1} free, but only {2} are available.\n\nChoose a smaller test file or free up some space on the disk.¦Spazio insufficiente su {0}: per il test servono almeno {1} liberi, ma ce ne sono solo {2}.\n\nScegli un file di test più piccolo oppure libera spazio sul disco.¦Недостаточно места на {0}: для теста нужно не меньше {1} свободного места, а доступно только {2}.\n\nВыберите тестовый файл поменьше или освободите место на диске.¦No hay espacio suficiente en {0}: la prueba necesita al menos {1} libres, pero solo hay {2}.\n\nElige un archivo de prueba más pequeño o libera espacio en el disco.
+Automatic weekly TRIM is on (fstrim.timer)¦Il TRIM automatico settimanale è attivo (fstrim.timer)¦Автоматический еженедельный TRIM включён (fstrim.timer)¦El TRIM automático semanal está activado (fstrim.timer)
+The system regularly tells the SSD which blocks are free.¦Il sistema comunica regolarmente all'SSD quali blocchi sono liberi.¦Система регулярно сообщает SSD, какие блоки свободны.¦El sistema le indica regularmente al SSD qué bloques están libres.
+Optimize (TRIM) {0}¦Ottimizza (TRIM) {0}¦Оптимизация (TRIM) {0}¦Optimizar (TRIM) {0}
+TRIM will be run on {0} (fstrim, the same command the system runs every week).\n\nIt tells the SSD which blocks are FREE: your files are not read, moved or changed. It may take a few minutes.¦Verrà eseguito il TRIM su {0} (fstrim, lo stesso comando che il sistema esegue ogni settimana).\n\nComunica all'SSD quali blocchi sono LIBERI: i tuoi file non vengono letti, spostati né modificati. Può richiedere qualche minuto.¦Для {0} будет выполнен TRIM (fstrim — та же команда, которую система запускает каждую неделю).\n\nОна сообщает SSD, какие блоки СВОБОДНЫ: ваши файлы не читаются, не перемещаются и не изменяются. Это может занять несколько минут.¦Se ejecutará TRIM en {0} (fstrim, el mismo comando que el sistema ejecuta cada semana).\n\nIndica al SSD qué bloques están LIBRES: tus archivos no se leen, no se mueven ni se modifican. Puede tardar unos minutos.
+The file system of {0} is healthy¦Il file system di {0} è integro¦Файловая система {0} в порядке¦El sistema de archivos de {0} está en buen estado
+Encrypted (LUKS)¦Cifrata (LUKS)¦Зашифрованный (LUKS)¦Cifrada (LUKS)
+smartctl is not installed: install the smartmontools package to read the disk health.¦smartctl non è installato: installa il pacchetto smartmontools per leggere la salute del disco.¦smartctl не установлен: установите пакет smartmontools, чтобы читать состояние диска.¦smartctl no está instalado: instala el paquete smartmontools para leer la salud del disco.
+Without root access the SMART data cannot be read.¦Senza accesso root i dati SMART non sono leggibili.¦Без прав root данные SMART не читаются.¦Sin acceso root no se pueden leer los datos SMART.
+Unlock¦Sblocca¦Разблокировать¦Desbloquear
+Cancel¦Annulla¦Отмена¦Cancelar
+Device¦Dispositivo¦Устройство¦Dispositivo
+SMART self-assessment¦Autodiagnosi SMART¦Самодиагностика SMART¦Autoevaluación SMART
+Not mounted:¦Non montate:¦Не смонтированы:¦Sin montar:
+Without root access the SMART data cannot be read. Use "Unlock" in the sidebar.¦Senza accesso root i dati SMART non sono leggibili. Usa «Sblocca» nella barra laterale.¦Без прав root данные SMART не читаются. Нажмите «Разблокировать» на боковой панели.¦Sin acceso root no se pueden leer los datos SMART. Usa «Desbloquear» en la barra lateral.
+Without root access many checks and the surface scan are not available. Use "Unlock" in the sidebar.¦Senza accesso root molti controlli e la scansione della superficie non sono disponibili. Usa «Sblocca» nella barra laterale.¦Без прав root многие проверки и сканирование поверхности недоступны. Нажмите «Разблокировать» на боковой панели.¦Sin acceso root, muchas comprobaciones y el análisis de superficie no están disponibles. Usa «Desbloquear» en la barra lateral.
+The scan needs root access: use "Unlock" in the sidebar.¦La scansione richiede l'accesso root: usa «Sblocca» nella barra laterale.¦Для сканирования нужны права root: нажмите «Разблокировать» на боковой панели.¦El análisis necesita acceso root: usa «Desbloquear» en la barra lateral.
+Needs root access.¦Richiede l'accesso root.¦Нужны права root.¦Necesita acceso root.
+Done.¦Fatto.¦Готово.¦Hecho.
+This disk has no mounted file system, so it cannot be tested. Mount one of its partitions (for example by opening it in the file manager) and press "Refresh disks".¦Questo disco non ha file system montati, quindi non si può testare. Monta una delle sue partizioni (per esempio aprendola nel file manager) e premi «Aggiorna dischi».¦На этом диске нет смонтированных файловых систем, поэтому протестировать его нельзя. Смонтируйте один из его разделов (например, открыв его в файловом менеджере) и нажмите «Обновить список дисков».¦Este disco no tiene ningún sistema de archivos montado, así que no se puede probar. Monta una de sus particiones (por ejemplo, abriéndola en el gestor de archivos) y pulsa «Actualizar discos».
+DiskBench cannot write a test file on this disk without root access. Use "Unlock" in the sidebar.¦Senza accesso root DiskBench non può scrivere un file di test su questo disco. Usa «Sblocca» nella barra laterale.¦Без прав root DiskBench не может записать тестовый файл на этот диск. Нажмите «Разблокировать» на боковой панели.¦Sin acceso root, DiskBench no puede escribir un archivo de prueba en este disco. Usa «Desbloquear» en la barra lateral.
+Speed test  ·  disk {0}  ·  on {1}  ·  {2} free¦Test di velocità  ·  disco {0}  ·  su {1}  ·  {2} liberi¦Тест скорости  ·  диск {0}  ·  на {1}  ·  свободно {2}¦Prueba de velocidad  ·  disco {0}  ·  en {1}  ·  {2} libres
+1 MB/s = 1,000,000 bytes/s  ·  the value shown is the best run  ·  system cache bypassed (O_DIRECT)  ·  random, incompressible data¦1 MB/s = 1.000.000 byte/s  ·  il valore mostrato è il passaggio migliore  ·  cache di sistema esclusa (O_DIRECT)  ·  dati casuali non comprimibili¦1 MB/s = 1 000 000 байт/с  ·  показан лучший прогон  ·  системный кэш не используется (O_DIRECT)  ·  случайные несжимаемые данные¦1 MB/s = 1.000.000 bytes/s  ·  el valor mostrado es la mejor pasada  ·  sin caché del sistema (O_DIRECT)  ·  datos aleatorios no comprimibles
+engine: {0}¦motore: {0}¦движок: {0}¦motor: {0}
+engine: built-in (install fio for more precise results)¦motore: integrato (installa fio per risultati più precisi)¦движок: встроенный (установите fio для более точных результатов)¦motor: integrado (instala fio para obtener resultados más precisos)
+Cannot start the test: not enough free space on {0}¦Impossibile avviare il test: spazio insufficiente su {0}¦Не удаётся начать тест: недостаточно свободного места на {0}¦No se puede iniciar la prueba: no hay espacio suficiente en {0}
+Preparing the test file on {0}  ·  {1:0}%¦Preparazione del file di test su {0}  ·  {1:0}%¦Подготовка тестового файла на {0}  ·  {1:0}%¦Preparando el archivo de prueba en {0}  ·  {1:0} %
+The disk's own self-assessment reports a failure (SMART overall-health: FAILED)¦L'autodiagnosi del disco segnala un guasto (SMART overall-health: FAILED)¦Самодиагностика диска сообщает о неисправности (SMART overall-health: FAILED)¦La autoevaluación del propio disco indica un fallo (SMART overall-health: FAILED)
+Passed¦Superata¦Пройдена¦Superada
+Failed¦Non superata¦Не пройдена¦No superada
+pkexec is not available. Close DiskBench and start it from a terminal with:  sudo diskbench¦pkexec non è disponibile. Chiudi DiskBench e avvialo da un terminale con:  sudo diskbench¦pkexec недоступен. Закройте DiskBench и запустите его из терминала командой:  sudo diskbench¦pkexec no está disponible. Cierra DiskBench e inícialo desde un terminal con:  sudo diskbench
+Root access was not granted.¦L'accesso root non è stato concesso.¦Права root не были предоставлены.¦No se ha concedido el acceso root.
+The root helper stopped. Press "Unlock" again.¦Il processo root si è interrotto. Premi di nuovo «Sblocca».¦Процесс с правами root остановился. Нажмите «Разблокировать» ещё раз.¦El proceso root se ha detenido. Pulsa «Desbloquear» de nuevo.
+Unlock root access to read the internal health of the disk.¦Sblocca l'accesso root per leggere la salute interna del disco.¦Разблокируйте права root, чтобы прочитать внутреннее состояние диска.¦Desbloquea el acceso root para leer la salud interna del disco.
+Automatic weekly TRIM is off¦Il TRIM automatico settimanale è disattivato¦Автоматический еженедельный TRIM выключен¦El TRIM automático semanal está desactivado
+Turn on automatic TRIM¦Attiva il TRIM automatico¦Включить автоматический TRIM¦Activar el TRIM automático
+The system's weekly TRIM service will be turned on (systemctl enable --now fstrim.timer).\n\nIt does not read, move or change any file.¦Verrà attivato il servizio settimanale di TRIM del sistema (systemctl enable --now fstrim.timer).\n\nNon legge, non sposta e non modifica nessun file.¦Будет включена еженедельная служба TRIM системы (systemctl enable --now fstrim.timer).\n\nФайлы не читаются, не перемещаются и не изменяются.¦Se activará el servicio semanal de TRIM del sistema (systemctl enable --now fstrim.timer).\n\nNo lee, no mueve ni modifica ningún archivo.
+{0} is almost full ({1:0}% free)¦{0} è quasi pieno ({1:0}% libero)¦{0} почти заполнен (свободно {1:0}%)¦{0} está casi lleno ({1:0} % libre)
+Checking the file system of {0} (read only)...¦Controllo del file system di {0} (sola lettura)...¦Проверка файловой системы {0} (только чтение)...¦Comprobando el sistema de archivos de {0} (solo lectura)...
+The file system of {0} was not checked¦Il file system di {0} non è stato controllato¦Файловая система {0} не проверялась¦No se ha comprobado el sistema de archivos de {0}
+DiskBench checks ext4 and btrfs. For {0}, use the tools of the system it belongs to.¦DiskBench controlla ext4 e btrfs. Per {0} usa gli strumenti del sistema a cui appartiene.¦DiskBench проверяет ext4 и btrfs. Для {0} используйте средства той системы, к которой она относится.¦DiskBench comprueba ext4 y btrfs. Para {0}, usa las herramientas del sistema al que pertenece.
+Errors in the file system of {0}¦Errori nel file system di {0}¦Ошибки файловой системы {0}¦Errores en el sistema de archivos de {0}
+The system recorded errors in this file system. DiskBench does NOT fix them on its own, so your files are never put at risk.¦Il sistema ha registrato errori in questo file system. DiskBench NON li corregge da solo, così i tuoi file non vengono mai messi a rischio.¦Система зафиксировала ошибки в этой файловой системе. DiskBench НЕ исправляет их самостоятельно, чтобы никогда не рисковать вашими файлами.¦El sistema ha registrado errores en este sistema de archivos. DiskBench NO los corrige por su cuenta, para no poner nunca en riesgo tus archivos.
+What to do: copy your important data to another disk first, then check it with  {0}  (for the system disk, start the PC from a live USB).¦Cosa fare: prima copia i dati importanti su un altro disco, poi controllalo con  {0}  (per il disco di sistema, avvia il PC da una chiavetta live).¦Что делать: сначала скопируйте важные данные на другой диск, затем проверьте её командой  {0}  (для системного диска загрузите ПК с live-USB).¦Qué hacer: primero copia tus datos importantes a otro disco y luego compruébalo con  {0}  (para el disco del sistema, arranca el PC desde un USB live).
+The file system check of {0} did not complete¦Il controllo del file system di {0} non è stato completato¦Проверка файловой системы {0} не завершена¦La comprobación del sistema de archivos de {0} no se ha completado
+Unlock root access to run it.¦Sblocca l'accesso root per eseguirlo.¦Разблокируйте права root, чтобы выполнить её.¦Desbloquea el acceso root para ejecutarla.
+Some disks can also be updated on Linux with fwupd (GNOME Software or KDE Discover).¦Su Linux alcuni dischi si possono aggiornare anche con fwupd (GNOME Software o KDE Discover).¦В Linux некоторые диски можно обновить и через fwupd (GNOME Software или KDE Discover).¦En Linux, algunos discos también se pueden actualizar con fwupd (GNOME Software o KDE Discover).
+The version shown ({0}) belongs to the enclosure, not to the disk. Unlock root access to read and check the real firmware.¦La versione mostrata ({0}) è quella del box, non del disco. Sblocca l'accesso root per leggere e verificare il firmware vero.¦Показанная версия ({0}) относится к корпусу, а не к диску. Разблокируйте права root, чтобы прочитать и проверить настоящую прошивку.¦La versión que se muestra ({0}) es la de la caja, no la del disco. Desbloquea el acceso root para leer y comprobar el firmware real.
+starting the system and programs¦avvio del sistema e dei programmi¦запуск системы и программ¦arranque del sistema y de los programas
+WARNING: during the test the system had to reset the connection to the disk {0} time(s). This is usually caused by the USB enclosure or adapter, the cable or the port (not enough power); less often by the disk itself. With every reset the PC may seem frozen for a few seconds and the results may come out lower than they really are. Try another USB port (preferably at the back), another cable or another enclosure.¦ATTENZIONE: durante il test il sistema ha dovuto reimpostare il collegamento con il disco (volte: {0}). Di solito la causa è il box o l'adattatore USB, il cavo o la porta (alimentazione insufficiente); più raramente il disco. A ogni reset il PC può sembrare bloccato per alcuni secondi e i risultati possono risultare più bassi del reale. Prova un'altra porta USB (meglio posteriore), un altro cavo o un altro box.¦ВНИМАНИЕ: во время теста системе пришлось сбрасывать подключение к диску (раз: {0}). Обычно причина в USB-корпусе или адаптере, кабеле или порте (не хватает питания), реже — в самом диске. При каждом сбросе ПК может на несколько секунд зависать, а результаты могут оказаться ниже реальных. Попробуйте другой USB-порт (лучше на задней панели), другой кабель или другой корпус.¦AVISO: durante la prueba el sistema tuvo que reiniciar la conexión con el disco (veces: {0}). Normalmente la causa es la caja o el adaptador USB, el cable o el puerto (alimentación insuficiente); con menos frecuencia, el propio disco. Con cada reinicio el PC puede parecer bloqueado unos segundos y los resultados pueden salir más bajos de lo real. Prueba otro puerto USB (mejor uno trasero), otro cable u otra caja.
+NOTE: DiskBench did not have root access, so the SMART data (internal disk health) was not read. For a complete analysis, unlock root access or start it with sudo.¦NOTA: DiskBench non aveva l'accesso root, quindi i dati SMART (salute interna del disco) non sono stati letti. Per un'analisi completa sblocca l'accesso root o avvialo con sudo.¦ПРИМЕЧАНИЕ: у DiskBench не было прав root, поэтому данные SMART (внутреннее состояние диска) не были прочитаны. Для полного анализа разблокируйте права root или запустите программу через sudo.¦NOTA: DiskBench no tenía acceso root, así que no se han leído los datos SMART (salud interna del disco). Para un análisis completo, desbloquea el acceso root o inícialo con sudo.
+VOLUMES (mounted file systems)¦VOLUMI (file system montati)¦ТОМА (смонтированные файловые системы)¦VOLÚMENES (sistemas de archivos montados)
+SPEED TEST  ·  {0}¦TEST DI VELOCITÀ  ·  {0}¦ТЕСТ СКОРОСТИ  ·  {0}¦PRUEBA DE VELOCIDAD  ·  {0}
+How to read it: higher numbers mean a faster disk. The sequential rows matter when copying big files; the 4K random rows, especially the single-queue one, matter for how responsive the system and your programs feel.¦Come leggerlo: numeri più alti significano un disco più veloce. Le righe sequenziali contano quando si copiano file grandi; le righe casuali 4K, soprattutto quella a coda singola, contano per la reattività del sistema e dei programmi.¦Как читать: чем больше числа, тем быстрее диск. Последовательные строки важны при копировании больших файлов; строки случайного доступа 4K, особенно с одиночной очередью, определяют отзывчивость системы и программ.¦Cómo leerlo: cuanto más altos los números, más rápido es el disco. Las filas secuenciales importan al copiar archivos grandes; las filas aleatorias 4K, sobre todo la de cola única, importan para la agilidad del sistema y de tus programas.
+Speed test on {0}: measurements of every run¦Test di velocità su {0}: misure di ogni passaggio¦Тест скорости на {0}: результаты каждого прогона¦Prueba de velocidad en {0}: medidas de cada pasada
+Report:¦Rapporto:¦Отчёт:¦Informe:
