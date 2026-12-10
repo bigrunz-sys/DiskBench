@@ -21,9 +21,9 @@ jobs:
       - name: Check translations
         shell: powershell
         run: |
-          $out = .\tools\check-translations.ps1
+          $out = @(.\tools\check-translations.ps1)
           $out
-          if ($out[-1] -notmatch 'problems: 0') { throw "translation problems" }
+          if ($out[$out.Count - 1] -notmatch 'problems: 0') { throw "translation problems" }
 
       - name: Build and package
         shell: powershell
