@@ -1,0 +1,30 @@
+name: Translation fix
+description: A text in Italian, Russian or Spanish is wrong or sounds odd
+labels: [translation]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options:
+        - Italiano
+        - Русский
+        - Español
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Copy it as it appears in the app (a screenshot is fine too).
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Better text
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: You can also edit `src/translations.txt` directly and open a pull request. See CONTRIBUTING.md.

@@ -1,0 +1,18 @@
+name: Idea or request
+description: A feature, a disk model to add to the speed table, a USB bridge that isn't recognised...
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+  - type: markdown
+    attributes:
+      value: |
+        Asking for a drive to be added to the expected-speed table? Include the exact model name and a link to the manufacturer's spec sheet with the rated read/write speeds.

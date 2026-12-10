@@ -1,0 +1,51 @@
+name: Bug report
+description: Something doesn't work, crashes or shows wrong values
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please **don't paste full reports or serial numbers**: the summary from `--cli` below is enough and contains no serials.
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (.deb)
+        - Linux (tarball)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DiskBench version
+      description: Shown at the bottom of the sidebar, or with `diskbench --version` on Linux.
+      placeholder: "2.3"
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Linux distribution (if on Linux)
+      placeholder: Ubuntu 24.04, Fedora 41, Arch...
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: disk
+    attributes:
+      label: Disk and connection
+      description: Disk model and how it's connected (internal SATA, NVMe slot, USB enclosure or dock, with its model if you know it).
+  - type: textarea
+    id: cli
+    attributes:
+      label: Output of the command-line summary
+      description: |
+        Windows: `DiskBench-cli.exe --check` (from the portable folder). Linux: `diskbench --cli`.
+      render: text
