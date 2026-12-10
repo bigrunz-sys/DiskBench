@@ -1,0 +1,75 @@
+# Builds DiskBench for Windows and Linux on GitHub's own machines, so the release files can be
+# traced back to the source code (required by SignPath for free code signing).
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check translations
+        shell: powershell
+        run: |
+          $out = .\tools\check-translations.ps1
+          $out
+          if ($out[-1] -notmatch 'problems: 0') { throw "translation problems" }
+
+      - name: Build and package
+        shell: powershell
+        run: .\tools\package.ps1
+
+      - name: Upload Windows files
+        id: upload-windows
+        uses: actions/upload-artifact@v4
+        with:
+          name: DiskBench-Windows
+          path: |
+            dist/DiskBench-Setup.exe
+            dist/DiskBench-Portable.zip
+          if-no-files-found: error
+
+      # Code signing with SignPath (enabled after the project is approved by SignPath Foundation):
+      # - name: Sign
+      #   uses: signpath/github-action-submit-signing-request@v1
+      #   with:
+      #     api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+      #     organization-id: <from SignPath>
+      #     project-slug: DiskBench
+      #     signing-policy-slug: release-signing
+      #     github-artifact-id: ${{ steps.upload-windows.outputs.artifact-id }}
+      #     wait-for-completion: true
+      #     output-artifact-directory: signed
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the Python code
+        run: python3 -m py_compile linux/diskbench/*.py
+
+      - name: Command line test with demo data
+        run: python3 linux/diskbench --cli --demo
+
+      - name: Build .deb and .tar.gz
+        run: sh linux/build.sh
+
+      - name: Upload Linux files
+        uses: actions/upload-artifact@v4
+        with:
+          name: DiskBench-Linux
+          path: |
+            dist/DiskBench-Linux.tar.gz
+            dist/diskbench_*_all.deb
+          if-no-files-found: error

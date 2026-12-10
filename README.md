@@ -105,4 +105,4 @@ All the interface text is in `src/translations.txt`, one line per text: English,
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Releases are built on GitHub Actions from this repository; see the [code signing policy](CODE_SIGNING.md).
