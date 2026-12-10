@@ -51,7 +51,7 @@ Get it from the [Releases page](https://github.com/bigrunz-sys/DiskBench/release
 - **DiskBench-Setup.exe** installs it for your Windows user, with Start menu and desktop shortcuts. No admin rights needed to install, and you can remove it from Settings → Apps.
 - **DiskBench-Portable.zip** needs no install. Unzip it anywhere (a USB stick works fine) and run `DiskBench.exe`.
 
-Windows may show "Windows protected your PC" the first time. That happens with programs that aren't code-signed. Click **More info**, then **Run anyway**.
+Windows may show "Windows protected your PC" the first time. That happens with programs that aren't code-signed. Click **More info**, then **Run anyway**. If you want to check the file first, here is its [VirusTotal report](https://www.virustotal.com/gui/file/30118e24f14212461fe19f5bdceae412b720c8dbdc24cd24ccad40f7db466658).
 
 ### Linux
 
