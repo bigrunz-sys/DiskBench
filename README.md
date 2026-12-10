@@ -46,6 +46,8 @@ And the same app on Linux, with a GTK 4 interface that fits in with GNOME and ot
 
 Get it from the [Releases page](https://github.com/bigrunz-sys/DiskBench/releases/latest).
 
+Code signing for the Windows files: free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org) (being set up, see the [code signing policy](CODE_SIGNING.md)).
+
 ### Windows 10 and 11
 
 - **DiskBench-Setup.exe** installs it for your Windows user, with Start menu and desktop shortcuts. No admin rights needed to install, and you can remove it from Settings → Apps.
